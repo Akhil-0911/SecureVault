@@ -1,0 +1,3108 @@
+{
+    "training_data": [
+        {
+            "content": "Technical report on blockchain implementation implementation and performance analysis.",
+            "category": "document"
+        },
+        {
+            "content": "Legal contract for confidentiality agreement specifying performance metrics and escalation procedures.",
+            "category": "document"
+        },
+        {
+            "content": "Employee handbook update detailing workplace safety protocols, emergency procedures, and professional behavior.",
+            "category": "document"
+        },
+        {
+            "content": "Technical report on AI integration implementation and performance analysis.",
+            "category": "document"
+        },
+        {
+            "content": "Employee handbook update detailing revised leave policies, data handling processes, and code of conduct.",
+            "category": "document"
+        },
+        {
+            "content": "Technical report on cybersecurity measures implementation and performance analysis.",
+            "category": "document"
+        },
+        {
+            "content": "Confidential memorandum outlining the company's product development, including system architecture and deployment plans.",
+            "category": "document"
+        },
+        {
+            "content": "Legal contract for confidentiality agreement specifying performance metrics and escalation procedures.",
+            "category": "document"
+        },
+        {
+            "content": "Internal audit report covering compliance with HIPAA and risk assessment.",
+            "category": "document"
+        },
+        {
+            "content": "Confidential memorandum outlining the company's technology adoption, including carbon footprint reduction targets and renewable energy plans.",
+            "category": "document"
+        },
+        {
+            "content": "Legal contract for confidentiality agreement specifying performance metrics and escalation procedures.",
+            "category": "document"
+        },
+        {
+            "content": "Confidential memorandum outlining the company's risk management, including customer feedback and improvement strategies.",
+            "category": "document"
+        },
+        {
+            "content": "Employee handbook update detailing data privacy guidelines, security checks, and dress code.",
+            "category": "document"
+        },
+        {
+            "content": "Confidential memorandum outlining the company's market analysis, including competitive landscape and SWOT analysis.",
+            "category": "document"
+        },
+        {
+            "content": "Internal audit report covering compliance with PCI DSS and risk assessment.",
+            "category": "document"
+        },
+        {
+            "content": "Confidential memorandum outlining the company's risk management, including competitive landscape and SWOT analysis.",
+            "category": "document"
+        },
+        {
+            "content": "Technical report on cloud computing implementation and performance analysis.",
+            "category": "document"
+        },
+        {
+            "content": "Internal audit report covering compliance with GDPR and risk assessment.",
+            "category": "document"
+        },
+        {
+            "content": "Technical report on AI integration implementation and performance analysis.",
+            "category": "document"
+        },
+        {
+            "content": "Legal contract for employment contract specifying non-disclosure terms and data protection requirements.",
+            "category": "document"
+        },
+        {
+            "content": "Legal contract for employment contract specifying roles and responsibilities, timelines, and intellectual property rights.",
+            "category": "document"
+        },
+        {
+            "content": "Internal audit report covering compliance with PCI DSS and risk assessment.",
+            "category": "document"
+        },
+        {
+            "content": "Employee handbook update detailing revised leave policies, compliance regulations, and dress code.",
+            "category": "document"
+        },
+        {
+            "content": "Technical report on cybersecurity measures implementation and performance analysis.",
+            "category": "document"
+        },
+        {
+            "content": "Technical report on blockchain implementation implementation and performance analysis.",
+            "category": "document"
+        },
+        {
+            "content": "Confidential memorandum outlining the company's market analysis, including system architecture and deployment plans.",
+            "category": "document"
+        },
+        {
+            "content": "Internal audit report covering compliance with ISO 27001 and risk assessment.",
+            "category": "document"
+        },
+        {
+            "content": "Legal contract for vendor agreement specifying non-disclosure terms and data protection requirements.",
+            "category": "document"
+        },
+        {
+            "content": "Technical report on AI integration implementation and performance analysis.",
+            "category": "document"
+        },
+        {
+            "content": "Technical report on cloud computing implementation and performance analysis.",
+            "category": "document"
+        },
+        {
+            "content": "Employee handbook update detailing workplace safety protocols, compliance regulations, and dress code.",
+            "category": "document"
+        },
+        {
+            "content": "Legal contract for employment contract specifying service descriptions, fees, penalties, and termination conditions.",
+            "category": "document"
+        },
+        {
+            "content": "Technical report on cloud computing implementation and performance analysis.",
+            "category": "document"
+        },
+        {
+            "content": "Legal contract for confidentiality agreement specifying non-disclosure terms and data protection requirements.",
+            "category": "document"
+        },
+        {
+            "content": "Employee handbook update detailing revised leave policies, compliance regulations, and anti-harassment policies.",
+            "category": "document"
+        },
+        {
+            "content": "Employee handbook update detailing employee conduct rules, data handling processes, and dress code.",
+            "category": "document"
+        },
+        {
+            "content": "Internal audit report covering compliance with PCI DSS and risk assessment.",
+            "category": "document"
+        },
+        {
+            "content": "Internal audit report covering compliance with SOX and risk assessment.",
+            "category": "document"
+        },
+        {
+            "content": "Internal audit report covering compliance with GDPR and risk assessment.",
+            "category": "document"
+        },
+        {
+            "content": "Confidential memorandum outlining the company's risk management, including security vulnerabilities and remediation steps.",
+            "category": "document"
+        },
+        {
+            "content": "Legal contract for vendor agreement specifying service descriptions, fees, penalties, and termination conditions.",
+            "category": "document"
+        },
+        {
+            "content": "Confidential memorandum outlining the company's technology adoption, including carbon footprint reduction targets and renewable energy plans.",
+            "category": "document"
+        },
+        {
+            "content": "Legal contract for service level agreement specifying roles and responsibilities, timelines, and intellectual property rights.",
+            "category": "document"
+        },
+        {
+            "content": "Technical report on cloud computing implementation and performance analysis.",
+            "category": "document"
+        },
+        {
+            "content": "Legal contract for partnership contract specifying performance metrics and escalation procedures.",
+            "category": "document"
+        },
+        {
+            "content": "Confidential memorandum outlining the company's market analysis, including system architecture and deployment plans.",
+            "category": "document"
+        },
+        {
+            "content": "Confidential memorandum outlining the company's market analysis, including security vulnerabilities and remediation steps.",
+            "category": "document"
+        },
+        {
+            "content": "Legal contract for confidentiality agreement specifying performance metrics and escalation procedures.",
+            "category": "document"
+        },
+        {
+            "content": "Employee handbook update detailing data privacy guidelines, security checks, and anti-harassment policies.",
+            "category": "document"
+        },
+        {
+            "content": "Technical report on blockchain implementation implementation and performance analysis.",
+            "category": "document"
+        },
+        {
+            "content": "Employee handbook update detailing data privacy guidelines, data handling processes, and professional behavior.",
+            "category": "document"
+        },
+        {
+            "content": "Legal contract for service level agreement specifying non-disclosure terms and data protection requirements.",
+            "category": "document"
+        },
+        {
+            "content": "Employee handbook update detailing revised leave policies, emergency procedures, and anti-harassment policies.",
+            "category": "document"
+        },
+        {
+            "content": "Confidential memorandum outlining the company's technology adoption, including system architecture and deployment plans.",
+            "category": "document"
+        },
+        {
+            "content": "Legal contract for vendor agreement specifying service descriptions, fees, penalties, and termination conditions.",
+            "category": "document"
+        },
+        {
+            "content": "Legal contract for partnership contract specifying roles and responsibilities, timelines, and intellectual property rights.",
+            "category": "document"
+        },
+        {
+            "content": "Technical report on IoT connectivity implementation and performance analysis.",
+            "category": "document"
+        },
+        {
+            "content": "Legal contract for employment contract specifying deliverables, payment terms, confidentiality clauses, and dispute resolution mechanisms.",
+            "category": "document"
+        },
+        {
+            "content": "Confidential memorandum outlining the company's risk management, including carbon footprint reduction targets and renewable energy plans.",
+            "category": "document"
+        },
+        {
+            "content": "Technical report on cloud computing implementation and performance analysis.",
+            "category": "document"
+        },
+        {
+            "content": "Employee handbook update detailing workplace safety protocols, compliance regulations, and ethical standards.",
+            "category": "document"
+        },
+        {
+            "content": "Confidential memorandum outlining the company's market analysis, including competitive landscape and SWOT analysis.",
+            "category": "document"
+        },
+        {
+            "content": "Technical report on cybersecurity measures implementation and performance analysis.",
+            "category": "document"
+        },
+        {
+            "content": "Employee handbook update detailing employee conduct rules, compliance regulations, and code of conduct.",
+            "category": "document"
+        },
+        {
+            "content": "Employee handbook update detailing workplace safety protocols, security checks, and professional behavior.",
+            "category": "document"
+        },
+        {
+            "content": "Confidential memorandum outlining the company's market analysis, including system architecture and deployment plans.",
+            "category": "document"
+        },
+        {
+            "content": "Internal audit report covering compliance with HIPAA and risk assessment.",
+            "category": "document"
+        },
+        {
+            "content": "Internal audit report covering compliance with ISO 27001 and risk assessment.",
+            "category": "document"
+        },
+        {
+            "content": "Legal contract for service level agreement specifying deliverables, payment terms, confidentiality clauses, and dispute resolution mechanisms.",
+            "category": "document"
+        },
+        {
+            "content": "Employee handbook update detailing data privacy guidelines, data handling processes, and professional behavior.",
+            "category": "document"
+        },
+        {
+            "content": "Employee handbook update detailing data privacy guidelines, security checks, and dress code.",
+            "category": "document"
+        },
+        {
+            "content": "Employee handbook update detailing workplace safety protocols, communication guidelines, and code of conduct.",
+            "category": "document"
+        },
+        {
+            "content": "Internal audit report covering compliance with SOX and risk assessment.",
+            "category": "document"
+        },
+        {
+            "content": "Internal audit report covering compliance with PCI DSS and risk assessment.",
+            "category": "document"
+        },
+        {
+            "content": "Confidential memorandum outlining the company's product development, including system architecture and deployment plans.",
+            "category": "document"
+        },
+        {
+            "content": "Confidential memorandum outlining the company's risk management, including carbon footprint reduction targets and renewable energy plans.",
+            "category": "document"
+        },
+        {
+            "content": "Technical report on blockchain implementation implementation and performance analysis.",
+            "category": "document"
+        },
+        {
+            "content": "Internal audit report covering compliance with ISO 27001 and risk assessment.",
+            "category": "document"
+        },
+        {
+            "content": "Legal contract for employment contract specifying performance metrics and escalation procedures.",
+            "category": "document"
+        },
+        {
+            "content": "Confidential memorandum outlining the company's sustainability initiatives, including carbon footprint reduction targets and renewable energy plans.",
+            "category": "document"
+        },
+        {
+            "content": "Employee handbook update detailing workplace safety protocols, security checks, and professional behavior.",
+            "category": "document"
+        },
+        {
+            "content": "Technical report on cloud computing implementation and performance analysis.",
+            "category": "document"
+        },
+        {
+            "content": "Internal audit report covering compliance with HIPAA and risk assessment.",
+            "category": "document"
+        },
+        {
+            "content": "Employee handbook update detailing remote work standards, compliance regulations, and anti-harassment policies.",
+            "category": "document"
+        },
+        {
+            "content": "Legal contract for service level agreement specifying service descriptions, fees, penalties, and termination conditions.",
+            "category": "document"
+        },
+        {
+            "content": "Internal audit report covering compliance with PCI DSS and risk assessment.",
+            "category": "document"
+        },
+        {
+            "content": "Employee handbook update detailing data privacy guidelines, communication guidelines, and ethical standards.",
+            "category": "document"
+        },
+        {
+            "content": "Confidential memorandum outlining the company's risk management, including system architecture and deployment plans.",
+            "category": "document"
+        },
+        {
+            "content": "Employee handbook update detailing workplace safety protocols, communication guidelines, and anti-harassment policies.",
+            "category": "document"
+        },
+        {
+            "content": "Internal audit report covering compliance with HIPAA and risk assessment.",
+            "category": "document"
+        },
+        {
+            "content": "Technical report on cloud computing implementation and performance analysis.",
+            "category": "document"
+        },
+        {
+            "content": "Legal contract for service level agreement specifying service descriptions, fees, penalties, and termination conditions.",
+            "category": "document"
+        },
+        {
+            "content": "Internal audit report covering compliance with HIPAA and risk assessment.",
+            "category": "document"
+        },
+        {
+            "content": "Internal audit report covering compliance with GDPR and risk assessment.",
+            "category": "document"
+        },
+        {
+            "content": "Employee handbook update detailing remote work standards, emergency procedures, and professional behavior.",
+            "category": "document"
+        },
+        {
+            "content": "Technical report on cybersecurity measures implementation and performance analysis.",
+            "category": "document"
+        },
+        {
+            "content": "Legal contract for vendor agreement specifying roles and responsibilities, timelines, and intellectual property rights.",
+            "category": "document"
+        },
+        {
+            "content": "Legal contract for vendor agreement specifying service descriptions, fees, penalties, and termination conditions.",
+            "category": "document"
+        },
+        {
+            "content": "Internal audit report covering compliance with GDPR and risk assessment.",
+            "category": "document"
+        },
+        {
+            "content": "Technical report on blockchain implementation implementation and performance analysis.",
+            "category": "document"
+        },
+        {
+            "content": "Legal contract for service level agreement specifying service descriptions, fees, penalties, and termination conditions.",
+            "category": "document"
+        },
+        {
+            "content": "Employee handbook update detailing employee conduct rules, data handling processes, and code of conduct.",
+            "category": "document"
+        },
+        {
+            "content": "Employee handbook update detailing remote work standards, security checks, and dress code.",
+            "category": "document"
+        },
+        {
+            "content": "Internal audit report covering compliance with GDPR and risk assessment.",
+            "category": "document"
+        },
+        {
+            "content": "Legal contract for confidentiality agreement specifying performance metrics and escalation procedures.",
+            "category": "document"
+        },
+        {
+            "content": "Technical report on cloud computing implementation and performance analysis.",
+            "category": "document"
+        },
+        {
+            "content": "Confidential memorandum outlining the company's market analysis, including customer feedback and improvement strategies.",
+            "category": "document"
+        },
+        {
+            "content": "Technical report on AI integration implementation and performance analysis.",
+            "category": "document"
+        },
+        {
+            "content": "Legal contract for confidentiality agreement specifying deliverables, payment terms, confidentiality clauses, and dispute resolution mechanisms.",
+            "category": "document"
+        },
+        {
+            "content": "Employee handbook update detailing revised leave policies, data handling processes, and professional behavior.",
+            "category": "document"
+        },
+        {
+            "content": "Inventory management spreadsheet tracking raw materials, reorder levels, production lead times, and warehouse locations.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "Budget forecast sheet including operational budgets, planned equipment purchases, and projected administrative expenses for the fiscal year 2025.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "QQ2 2024 sales data spreadsheet with detailed records of product returns, resource utilization, and profit margins.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "Inventory management spreadsheet tracking raw materials, reorder levels, supplier lead times, and store locations.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "Budget forecast sheet including operational budgets, planned capital expenditures, and projected operating costs for the fiscal year 2025.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "Sales performance sheet detailing best-selling products, Latin America, and sales representative metrics.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "QQ4 2025 marketing data spreadsheet with detailed records of employee performance, regional sales distribution, and engagement metrics.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "Sales performance sheet detailing featured products, Latin America, and team member metrics.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "Inventory management spreadsheet tracking product inventories, reorder levels, production lead times, and warehouse locations.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "Budget forecast sheet including operational budgets, planned capital expenditures, and projected operating costs for the fiscal year 2026.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "Sales performance sheet detailing product lines, North America, and team member metrics.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "QQ2 2025 HR data spreadsheet with detailed records of revenue, resource utilization, and engagement metrics.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "Sales performance sheet detailing product lines, North America, and team member metrics.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "Sales performance sheet detailing product lines, Latin America, and sales representative metrics.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "Budget forecast sheet including departmental budgets, planned capital expenditures, and projected operating costs for the fiscal year 2025.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "Inventory management spreadsheet tracking SKU quantities, reorder levels, supplier lead times, and store locations.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "Financial analysis spreadsheet with {revenues}, {costs}, and profit margins.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "Inventory management spreadsheet tracking SKU quantities, reorder levels, supplier lead times, and store locations.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "Inventory management spreadsheet tracking product inventories, reorder levels, supplier lead times, and warehouse locations.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "Sales performance sheet detailing best-selling products, Europe, and team member metrics.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "Inventory management spreadsheet tracking SKU quantities, reorder levels, supplier lead times, and store locations.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "Financial analysis spreadsheet with {revenues}, {costs}, and profit margins.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "Financial analysis spreadsheet with {revenues}, {costs}, and profit margins.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "Sales performance sheet detailing featured products, Asia-Pacific, and sales representative metrics.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "Inventory management spreadsheet tracking raw materials, reorder levels, supplier lead times, and store locations.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "QQ2 2024 marketing data spreadsheet with detailed records of customer acquisition, budget allocation, and KPIs.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "Financial analysis spreadsheet with {revenues}, {costs}, and profit margins.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "Budget forecast sheet including project budgets, planned travel expenses, and projected training costs for the fiscal year 2025.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "QQ1 2024 IT data spreadsheet with detailed records of employee performance, market share, and efficiency scores.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "QQ3 2026 HR data spreadsheet with detailed records of market penetration, budget allocation, and profit margins.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "Budget forecast sheet including project budgets, planned operating expenses, and projected administrative expenses for the fiscal year 2025.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "Inventory management spreadsheet tracking product inventories, reorder levels, production lead times, and warehouse locations.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "Sales performance sheet detailing product lines, Asia-Pacific, and sales representative metrics.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "Inventory management spreadsheet tracking product inventories, reorder levels, production lead times, and store locations.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "Financial analysis spreadsheet with {revenues}, {costs}, and profit margins.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "Budget forecast sheet including marketing budgets, planned operating expenses, and projected training costs for the fiscal year 2024.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "Financial analysis spreadsheet with {revenues}, {costs}, and profit margins.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "Financial analysis spreadsheet with {revenues}, {costs}, and profit margins.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "Inventory management spreadsheet tracking product inventories, reorder levels, supplier lead times, and store locations.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "QQ3 2026 finance data spreadsheet with detailed records of product returns, customer demographics, and growth rates.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "Budget forecast sheet including departmental budgets, planned travel expenses, and projected operating costs for the fiscal year 2026.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "Inventory management spreadsheet tracking SKU quantities, reorder levels, production lead times, and warehouse locations.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "Financial analysis spreadsheet with {revenues}, {costs}, and profit margins.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "Sales performance sheet detailing product lines, Europe, and sales representative metrics.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "QQ3 2024 IT data spreadsheet with detailed records of employee performance, resource utilization, and engagement metrics.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "Budget forecast sheet including operational budgets, planned travel expenses, and projected training costs for the fiscal year 2024.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "Budget forecast sheet including departmental budgets, planned travel expenses, and projected administrative expenses for the fiscal year 2024.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "QQ1 2026 finance data spreadsheet with detailed records of employee performance, resource utilization, and engagement metrics.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "Inventory management spreadsheet tracking product inventories, reorder levels, supplier lead times, and store locations.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "Financial analysis spreadsheet with {revenues}, {costs}, and profit margins.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "QQ1 2026 sales data spreadsheet with detailed records of product returns, market share, and efficiency scores.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "Budget forecast sheet including operational budgets, planned equipment purchases, and projected operating costs for the fiscal year 2026.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "Budget forecast sheet including operational budgets, planned equipment purchases, and projected administrative expenses for the fiscal year 2026.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "QQ1 2026 HR data spreadsheet with detailed records of customer acquisition, customer demographics, and profit margins.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "Budget forecast sheet including operational budgets, planned operating expenses, and projected training costs for the fiscal year 2026.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "Financial analysis spreadsheet with {revenues}, {costs}, and profit margins.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "QQ4 2024 IT data spreadsheet with detailed records of customer acquisition, budget allocation, and efficiency scores.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "QQ3 2026 HR data spreadsheet with detailed records of revenue, resource utilization, and growth rates.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "QQ4 2024 marketing data spreadsheet with detailed records of customer acquisition, customer demographics, and engagement metrics.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "QQ2 2025 finance data spreadsheet with detailed records of revenue, budget allocation, and efficiency scores.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "Financial analysis spreadsheet with {revenues}, {costs}, and profit margins.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "Financial analysis spreadsheet with {revenues}, {costs}, and profit margins.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "Financial analysis spreadsheet with {revenues}, {costs}, and profit margins.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "Sales performance sheet detailing featured products, Latin America, and team member metrics.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "Financial analysis spreadsheet with {revenues}, {costs}, and profit margins.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "Financial analysis spreadsheet with {revenues}, {costs}, and profit margins.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "QQ3 2025 finance data spreadsheet with detailed records of revenue, budget allocation, and growth rates.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "Budget forecast sheet including marketing budgets, planned equipment purchases, and projected training costs for the fiscal year 2025.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "Inventory management spreadsheet tracking SKU quantities, reorder levels, production lead times, and warehouse locations.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "Budget forecast sheet including marketing budgets, planned capital expenditures, and projected operating costs for the fiscal year 2026.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "QQ1 2025 sales data spreadsheet with detailed records of market penetration, budget allocation, and engagement metrics.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "Inventory management spreadsheet tracking SKU quantities, reorder levels, production lead times, and store locations.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "Budget forecast sheet including marketing budgets, planned equipment purchases, and projected administrative expenses for the fiscal year 2024.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "Financial analysis spreadsheet with {revenues}, {costs}, and profit margins.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "Sales performance sheet detailing best-selling products, North America, and sales representative metrics.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "QQ2 2025 sales data spreadsheet with detailed records of customer acquisition, resource utilization, and growth rates.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "Financial analysis spreadsheet with {revenues}, {costs}, and profit margins.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "Financial analysis spreadsheet with {revenues}, {costs}, and profit margins.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "Budget forecast sheet including marketing budgets, planned capital expenditures, and projected operating costs for the fiscal year 2025.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "QQ1 2026 HR data spreadsheet with detailed records of market penetration, budget allocation, and profit margins.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "QQ4 2026 HR data spreadsheet with detailed records of customer acquisition, budget allocation, and growth rates.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "Financial analysis spreadsheet with {revenues}, {costs}, and profit margins.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "Financial analysis spreadsheet with {revenues}, {costs}, and profit margins.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "Budget forecast sheet including project budgets, planned equipment purchases, and projected training costs for the fiscal year 2026.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "Budget forecast sheet including departmental budgets, planned operating expenses, and projected operating costs for the fiscal year 2024.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "QQ4 2025 sales data spreadsheet with detailed records of product returns, market share, and KPIs.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "Financial analysis spreadsheet with {revenues}, {costs}, and profit margins.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "Sales performance sheet detailing featured products, Latin America, and team member metrics.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "Budget forecast sheet including operational budgets, planned capital expenditures, and projected operating costs for the fiscal year 2024.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "QQ1 2024 marketing data spreadsheet with detailed records of market penetration, resource utilization, and engagement metrics.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "Budget forecast sheet including project budgets, planned equipment purchases, and projected administrative expenses for the fiscal year 2026.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "QQ2 2024 IT data spreadsheet with detailed records of market penetration, budget allocation, and efficiency scores.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "QQ2 2026 marketing data spreadsheet with detailed records of revenue, budget allocation, and profit margins.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "Budget forecast sheet including departmental budgets, planned operating expenses, and projected operating costs for the fiscal year 2025.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "Inventory management spreadsheet tracking product inventories, reorder levels, production lead times, and warehouse locations.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "QQ3 2026 IT data spreadsheet with detailed records of revenue, customer demographics, and profit margins.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "Inventory management spreadsheet tracking product inventories, reorder levels, production lead times, and store locations.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "QQ4 2025 finance data spreadsheet with detailed records of customer acquisition, budget allocation, and profit margins.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "Sales performance sheet detailing best-selling products, Asia-Pacific, and team member metrics.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "Sales performance sheet detailing best-selling products, Asia-Pacific, and team member metrics.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "Inventory management spreadsheet tracking SKU quantities, reorder levels, production lead times, and store locations.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "Budget forecast sheet including departmental budgets, planned travel expenses, and projected administrative expenses for the fiscal year 2025.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "Budget forecast sheet including project budgets, planned capital expenditures, and projected operating costs for the fiscal year 2024.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "QQ1 2024 HR data spreadsheet with detailed records of employee performance, budget allocation, and KPIs.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "Financial analysis spreadsheet with {revenues}, {costs}, and profit margins.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "Inventory management spreadsheet tracking SKU quantities, reorder levels, production lead times, and warehouse locations.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "Sales performance sheet detailing product lines, Latin America, and sales representative metrics.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "Financial analysis spreadsheet with {revenues}, {costs}, and profit margins.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "Budget forecast sheet including marketing budgets, planned travel expenses, and projected training costs for the fiscal year 2026.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "Budget forecast sheet including operational budgets, planned capital expenditures, and projected training costs for the fiscal year 2026.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "Project kickoff presentation outlining business objectives, deadlines, stakeholder roles, and risk mitigation strategies.",
+            "category": "presentation"
+        },
+        {
+            "content": "Annual business review slides covering financial performance, market share changes, and strategic growth initiatives.",
+            "category": "presentation"
+        },
+        {
+            "content": "Annual business review slides covering financial performance, market share changes, and strategic growth initiatives.",
+            "category": "presentation"
+        },
+        {
+            "content": "Quarterly team meeting presentation with project updates and resource allocation.",
+            "category": "presentation"
+        },
+        {
+            "content": "Project kickoff presentation outlining business objectives, deadlines, stakeholder roles, and risk mitigation strategies.",
+            "category": "presentation"
+        },
+        {
+            "content": "Project kickoff presentation outlining project goals, milestones, stakeholder roles, and risk mitigation strategies.",
+            "category": "presentation"
+        },
+        {
+            "content": "Marketing campaign results presentation featuring KPIs, customer engagement metrics, and ROI analysis from social media ads.",
+            "category": "presentation"
+        },
+        {
+            "content": "Marketing campaign results presentation featuring KPIs, customer engagement metrics, and ROI analysis from search engine ads.",
+            "category": "presentation"
+        },
+        {
+            "content": "Project kickoff presentation outlining success criteria, deadlines, stakeholder roles, and risk mitigation strategies.",
+            "category": "presentation"
+        },
+        {
+            "content": "Annual business review slides covering financial performance, market share changes, and strategic growth initiatives.",
+            "category": "presentation"
+        },
+        {
+            "content": "Marketing campaign results presentation featuring KPIs, customer engagement metrics, and ROI analysis from search engine ads.",
+            "category": "presentation"
+        },
+        {
+            "content": "Annual business review slides covering financial performance, market share changes, and strategic growth initiatives.",
+            "category": "presentation"
+        },
+        {
+            "content": "Annual business review slides covering financial performance, market share changes, and strategic growth initiatives.",
+            "category": "presentation"
+        },
+        {
+            "content": "Product launch presentation with marketing strategy, timeline, and competitor analysis.",
+            "category": "presentation"
+        },
+        {
+            "content": "Product launch presentation with marketing strategy, timeline, and competitor analysis.",
+            "category": "presentation"
+        },
+        {
+            "content": "Annual business review slides covering financial performance, market share changes, and strategic growth initiatives.",
+            "category": "presentation"
+        },
+        {
+            "content": "Product launch presentation with marketing strategy, timeline, and competitor analysis.",
+            "category": "presentation"
+        },
+        {
+            "content": "Marketing campaign results presentation featuring KPIs, customer engagement metrics, and ROI analysis from email ads.",
+            "category": "presentation"
+        },
+        {
+            "content": "Annual business review slides covering financial performance, market share changes, and strategic growth initiatives.",
+            "category": "presentation"
+        },
+        {
+            "content": "Project kickoff presentation outlining success criteria, milestones, stakeholder roles, and risk mitigation strategies.",
+            "category": "presentation"
+        },
+        {
+            "content": "Project kickoff presentation outlining success criteria, project phases, stakeholder roles, and risk mitigation strategies.",
+            "category": "presentation"
+        },
+        {
+            "content": "Product launch presentation with marketing strategy, timeline, and competitor analysis.",
+            "category": "presentation"
+        },
+        {
+            "content": "Marketing campaign results presentation featuring KPIs, customer engagement metrics, and ROI analysis from email ads.",
+            "category": "presentation"
+        },
+        {
+            "content": "Project kickoff presentation outlining success criteria, deadlines, stakeholder roles, and risk mitigation strategies.",
+            "category": "presentation"
+        },
+        {
+            "content": "Quarterly team meeting presentation with project updates and resource allocation.",
+            "category": "presentation"
+        },
+        {
+            "content": "Annual business review slides covering financial performance, market share changes, and strategic growth initiatives.",
+            "category": "presentation"
+        },
+        {
+            "content": "Project kickoff presentation outlining success criteria, project phases, stakeholder roles, and risk mitigation strategies.",
+            "category": "presentation"
+        },
+        {
+            "content": "Project kickoff presentation outlining success criteria, deadlines, stakeholder roles, and risk mitigation strategies.",
+            "category": "presentation"
+        },
+        {
+            "content": "Product launch presentation with marketing strategy, timeline, and competitor analysis.",
+            "category": "presentation"
+        },
+        {
+            "content": "Quarterly team meeting presentation with project updates and resource allocation.",
+            "category": "presentation"
+        },
+        {
+            "content": "Product launch presentation with marketing strategy, timeline, and competitor analysis.",
+            "category": "presentation"
+        },
+        {
+            "content": "Project kickoff presentation outlining business objectives, deadlines, stakeholder roles, and risk mitigation strategies.",
+            "category": "presentation"
+        },
+        {
+            "content": "Project kickoff presentation outlining success criteria, deadlines, stakeholder roles, and risk mitigation strategies.",
+            "category": "presentation"
+        },
+        {
+            "content": "Annual business review slides covering financial performance, market share changes, and strategic growth initiatives.",
+            "category": "presentation"
+        },
+        {
+            "content": "Product launch presentation with marketing strategy, timeline, and competitor analysis.",
+            "category": "presentation"
+        },
+        {
+            "content": "Product launch presentation with marketing strategy, timeline, and competitor analysis.",
+            "category": "presentation"
+        },
+        {
+            "content": "Annual business review slides covering financial performance, market share changes, and strategic growth initiatives.",
+            "category": "presentation"
+        },
+        {
+            "content": "Product launch presentation with marketing strategy, timeline, and competitor analysis.",
+            "category": "presentation"
+        },
+        {
+            "content": "Quarterly team meeting presentation with project updates and resource allocation.",
+            "category": "presentation"
+        },
+        {
+            "content": "Annual business review slides covering financial performance, market share changes, and strategic growth initiatives.",
+            "category": "presentation"
+        },
+        {
+            "content": "Project kickoff presentation outlining project goals, deadlines, stakeholder roles, and risk mitigation strategies.",
+            "category": "presentation"
+        },
+        {
+            "content": "Product launch presentation with marketing strategy, timeline, and competitor analysis.",
+            "category": "presentation"
+        },
+        {
+            "content": "Quarterly team meeting presentation with project updates and resource allocation.",
+            "category": "presentation"
+        },
+        {
+            "content": "Product launch presentation with marketing strategy, timeline, and competitor analysis.",
+            "category": "presentation"
+        },
+        {
+            "content": "Quarterly team meeting presentation with project updates and resource allocation.",
+            "category": "presentation"
+        },
+        {
+            "content": "Marketing campaign results presentation featuring KPIs, customer engagement metrics, and ROI analysis from search engine ads.",
+            "category": "presentation"
+        },
+        {
+            "content": "Product launch presentation with marketing strategy, timeline, and competitor analysis.",
+            "category": "presentation"
+        },
+        {
+            "content": "Quarterly team meeting presentation with project updates and resource allocation.",
+            "category": "presentation"
+        },
+        {
+            "content": "Annual business review slides covering financial performance, market share changes, and strategic growth initiatives.",
+            "category": "presentation"
+        },
+        {
+            "content": "Project kickoff presentation outlining business objectives, deadlines, stakeholder roles, and risk mitigation strategies.",
+            "category": "presentation"
+        },
+        {
+            "content": "Annual business review slides covering financial performance, market share changes, and strategic growth initiatives.",
+            "category": "presentation"
+        },
+        {
+            "content": "Quarterly team meeting presentation with project updates and resource allocation.",
+            "category": "presentation"
+        },
+        {
+            "content": "Annual business review slides covering financial performance, market share changes, and strategic growth initiatives.",
+            "category": "presentation"
+        },
+        {
+            "content": "Annual business review slides covering financial performance, market share changes, and strategic growth initiatives.",
+            "category": "presentation"
+        },
+        {
+            "content": "Annual business review slides covering financial performance, market share changes, and strategic growth initiatives.",
+            "category": "presentation"
+        },
+        {
+            "content": "Quarterly team meeting presentation with project updates and resource allocation.",
+            "category": "presentation"
+        },
+        {
+            "content": "Project kickoff presentation outlining success criteria, deadlines, stakeholder roles, and risk mitigation strategies.",
+            "category": "presentation"
+        },
+        {
+            "content": "Product launch presentation with marketing strategy, timeline, and competitor analysis.",
+            "category": "presentation"
+        },
+        {
+            "content": "Annual business review slides covering financial performance, market share changes, and strategic growth initiatives.",
+            "category": "presentation"
+        },
+        {
+            "content": "Marketing campaign results presentation featuring KPIs, customer engagement metrics, and ROI analysis from email ads.",
+            "category": "presentation"
+        },
+        {
+            "content": "Project kickoff presentation outlining project goals, milestones, stakeholder roles, and risk mitigation strategies.",
+            "category": "presentation"
+        },
+        {
+            "content": "Quarterly team meeting presentation with project updates and resource allocation.",
+            "category": "presentation"
+        },
+        {
+            "content": "Quarterly team meeting presentation with project updates and resource allocation.",
+            "category": "presentation"
+        },
+        {
+            "content": "Project kickoff presentation outlining success criteria, project phases, stakeholder roles, and risk mitigation strategies.",
+            "category": "presentation"
+        },
+        {
+            "content": "Marketing campaign results presentation featuring KPIs, customer engagement metrics, and ROI analysis from email ads.",
+            "category": "presentation"
+        },
+        {
+            "content": "Project kickoff presentation outlining business objectives, deadlines, stakeholder roles, and risk mitigation strategies.",
+            "category": "presentation"
+        },
+        {
+            "content": "Product launch presentation with marketing strategy, timeline, and competitor analysis.",
+            "category": "presentation"
+        },
+        {
+            "content": "Quarterly team meeting presentation with project updates and resource allocation.",
+            "category": "presentation"
+        },
+        {
+            "content": "Product launch presentation with marketing strategy, timeline, and competitor analysis.",
+            "category": "presentation"
+        },
+        {
+            "content": "Product launch presentation with marketing strategy, timeline, and competitor analysis.",
+            "category": "presentation"
+        },
+        {
+            "content": "Product launch presentation with marketing strategy, timeline, and competitor analysis.",
+            "category": "presentation"
+        },
+        {
+            "content": "Project kickoff presentation outlining business objectives, deadlines, stakeholder roles, and risk mitigation strategies.",
+            "category": "presentation"
+        },
+        {
+            "content": "Annual business review slides covering financial performance, market share changes, and strategic growth initiatives.",
+            "category": "presentation"
+        },
+        {
+            "content": "Quarterly team meeting presentation with project updates and resource allocation.",
+            "category": "presentation"
+        },
+        {
+            "content": "Project kickoff presentation outlining success criteria, milestones, stakeholder roles, and risk mitigation strategies.",
+            "category": "presentation"
+        },
+        {
+            "content": "Product launch presentation with marketing strategy, timeline, and competitor analysis.",
+            "category": "presentation"
+        },
+        {
+            "content": "Project kickoff presentation outlining success criteria, deadlines, stakeholder roles, and risk mitigation strategies.",
+            "category": "presentation"
+        },
+        {
+            "content": "Annual business review slides covering financial performance, market share changes, and strategic growth initiatives.",
+            "category": "presentation"
+        },
+        {
+            "content": "Project kickoff presentation outlining business objectives, deadlines, stakeholder roles, and risk mitigation strategies.",
+            "category": "presentation"
+        },
+        {
+            "content": "Quarterly team meeting presentation with project updates and resource allocation.",
+            "category": "presentation"
+        },
+        {
+            "content": "Product launch presentation with marketing strategy, timeline, and competitor analysis.",
+            "category": "presentation"
+        },
+        {
+            "content": "Marketing campaign results presentation featuring KPIs, customer engagement metrics, and ROI analysis from search engine ads.",
+            "category": "presentation"
+        },
+        {
+            "content": "Product launch presentation with marketing strategy, timeline, and competitor analysis.",
+            "category": "presentation"
+        },
+        {
+            "content": "Marketing campaign results presentation featuring KPIs, customer engagement metrics, and ROI analysis from social media ads.",
+            "category": "presentation"
+        },
+        {
+            "content": "Annual business review slides covering financial performance, market share changes, and strategic growth initiatives.",
+            "category": "presentation"
+        },
+        {
+            "content": "Quarterly team meeting presentation with project updates and resource allocation.",
+            "category": "presentation"
+        },
+        {
+            "content": "Marketing campaign results presentation featuring KPIs, customer engagement metrics, and ROI analysis from social media ads.",
+            "category": "presentation"
+        },
+        {
+            "content": "Annual business review slides covering financial performance, market share changes, and strategic growth initiatives.",
+            "category": "presentation"
+        },
+        {
+            "content": "Marketing campaign results presentation featuring KPIs, customer engagement metrics, and ROI analysis from social media ads.",
+            "category": "presentation"
+        },
+        {
+            "content": "Annual business review slides covering financial performance, market share changes, and strategic growth initiatives.",
+            "category": "presentation"
+        },
+        {
+            "content": "Product launch presentation with marketing strategy, timeline, and competitor analysis.",
+            "category": "presentation"
+        },
+        {
+            "content": "Product launch presentation with marketing strategy, timeline, and competitor analysis.",
+            "category": "presentation"
+        },
+        {
+            "content": "Marketing campaign results presentation featuring KPIs, customer engagement metrics, and ROI analysis from search engine ads.",
+            "category": "presentation"
+        },
+        {
+            "content": "Marketing campaign results presentation featuring KPIs, customer engagement metrics, and ROI analysis from affiliate ads.",
+            "category": "presentation"
+        },
+        {
+            "content": "Annual business review slides covering financial performance, market share changes, and strategic growth initiatives.",
+            "category": "presentation"
+        },
+        {
+            "content": "Annual business review slides covering financial performance, market share changes, and strategic growth initiatives.",
+            "category": "presentation"
+        },
+        {
+            "content": "Quarterly team meeting presentation with project updates and resource allocation.",
+            "category": "presentation"
+        },
+        {
+            "content": "Annual business review slides covering financial performance, market share changes, and strategic growth initiatives.",
+            "category": "presentation"
+        },
+        {
+            "content": "Marketing campaign results presentation featuring KPIs, customer engagement metrics, and ROI analysis from affiliate ads.",
+            "category": "presentation"
+        },
+        {
+            "content": "Annual business review slides covering financial performance, market share changes, and strategic growth initiatives.",
+            "category": "presentation"
+        },
+        {
+            "content": "Project kickoff presentation outlining success criteria, milestones, stakeholder roles, and risk mitigation strategies.",
+            "category": "presentation"
+        },
+        {
+            "content": "Marketing campaign results presentation featuring KPIs, customer engagement metrics, and ROI analysis from affiliate ads.",
+            "category": "presentation"
+        },
+        {
+            "content": "Product launch presentation with marketing strategy, timeline, and competitor analysis.",
+            "category": "presentation"
+        },
+        {
+            "content": "Quarterly team meeting presentation with project updates and resource allocation.",
+            "category": "presentation"
+        },
+        {
+            "content": "Annual business review slides covering financial performance, market share changes, and strategic growth initiatives.",
+            "category": "presentation"
+        },
+        {
+            "content": "Product launch presentation with marketing strategy, timeline, and competitor analysis.",
+            "category": "presentation"
+        },
+        {
+            "content": "Product launch presentation with marketing strategy, timeline, and competitor analysis.",
+            "category": "presentation"
+        },
+        {
+            "content": "Project kickoff presentation outlining success criteria, project phases, stakeholder roles, and risk mitigation strategies.",
+            "category": "presentation"
+        },
+        {
+            "content": "Quarterly team meeting presentation with project updates and resource allocation.",
+            "category": "presentation"
+        },
+        {
+            "content": "Product launch presentation with marketing strategy, timeline, and competitor analysis.",
+            "category": "presentation"
+        },
+        {
+            "content": "try:\n    result = process()\nexcept ValueError as e:\n    print(f'Value error: {e}')",
+            "category": "code"
+        },
+        {
+            "content": "def fetch_data(input_data):\n    return price * (1 - discount_rate)",
+            "category": "code"
+        },
+        {
+            "content": "try:\n    data = load_data(file_path)\nexcept ConnectionError as e:\n    print('Timeout')",
+            "category": "code"
+        },
+        {
+            "content": "import {module}\n\ndef {function_name}():\n    {body}",
+            "category": "code"
+        },
+        {
+            "content": "class SalesReport:\n    def __init__(self, config):\n        self.username = username\n        self.email = email\n\n    def update_inventory(self):\n        print('Inventory updated')",
+            "category": "code"
+        },
+        {
+            "content": "def calculate_discount(df):\n    return price * (1 - discount_rate)",
+            "category": "code"
+        },
+        {
+            "content": "try:\n    response = requests.get(url)\nexcept Exception as e:\n    print('I/O error')",
+            "category": "code"
+        },
+        {
+            "content": "class SalesReport:\n    def __init__(self, data):\n        self.data = data\n\n    def connect(self):\n        print(f'User: {self.username}, Email: {self.email}')",
+            "category": "code"
+        },
+        {
+            "content": "try:\n    connection = db.connect()\nexcept IOError as e:\n    print('Timeout')",
+            "category": "code"
+        },
+        {
+            "content": "try:\n    data = load_data(file_path)\nexcept Exception as e:\n    print('Error occurred')",
+            "category": "code"
+        },
+        {
+            "content": "try:\n    data = load_data(file_path)\nexcept ValueError as e:\n    print(f'Value error: {e}')",
+            "category": "code"
+        },
+        {
+            "content": "import {module}\n\ndef {function_name}():\n    {body}",
+            "category": "code"
+        },
+        {
+            "content": "try:\n    data = load_data(file_path)\nexcept ValueError as e:\n    print(f'Value error: {e}')",
+            "category": "code"
+        },
+        {
+            "content": "def analyze_sales(input_data):\n    response = requests.get(api_url)\n    return response.json()",
+            "category": "code"
+        },
+        {
+            "content": "def fetch_data():\n    '''Fetch data from API endpoint'''\n    summary = df.describe()\n    return summary\n\nclass SalesReport:\n    def __init__(self, data):\n        self.server = smtp_server",
+            "category": "code"
+        },
+        {
+            "content": "import {module}\n\ndef {function_name}():\n    {body}",
+            "category": "code"
+        },
+        {
+            "content": "def process_data():\n    '''Send email notification'''\n    result = transform(input_data)\n    return result\n\nclass User:\n    def __init__(self, data):\n        self.username = username\n        self.email = email",
+            "category": "code"
+        },
+        {
+            "content": "try:\n    data = load_data(file_path)\nexcept ConnectionError as e:\n    print(f'Value error: {e}')",
+            "category": "code"
+        },
+        {
+            "content": "import {module}\n\ndef {function_name}():\n    {body}",
+            "category": "code"
+        },
+        {
+            "content": "class User:\n    def __init__(self, username, email):\n        self.server = smtp_server\n\n    def display_info(self):\n        print('Connected')",
+            "category": "code"
+        },
+        {
+            "content": "class InventoryManager:\n    def __init__(self, config):\n        self.config = config\n\n    def update_inventory(self):\n        print('Report sent')",
+            "category": "code"
+        },
+        {
+            "content": "import {module}\n\ndef {function_name}():\n    {body}",
+            "category": "code"
+        },
+        {
+            "content": "def calculate_discount(df):\n    '''Send email notification'''\n    result = transform(input_data)\n    return result\n\nclass User:\n    def __init__(self, smtp_server):\n        self.inventory = inventory",
+            "category": "code"
+        },
+        {
+            "content": "class SalesReport:\n    def __init__(self, data):\n        self.server = smtp_server\n\n    def display_info(self):\n        print(f'User: {self.username}, Email: {self.email}')",
+            "category": "code"
+        },
+        {
+            "content": "class InventoryManager:\n    def __init__(self, config):\n        self.config = config\n\n    def update_inventory(self):\n        print(f'User: {self.username}, Email: {self.email}')",
+            "category": "code"
+        },
+        {
+            "content": "class SalesReport:\n    def __init__(self, config):\n        self.username = username\n        self.email = email\n\n    def logout(self):\n        print('Connected')",
+            "category": "code"
+        },
+        {
+            "content": "class User:\n    def __init__(self, username, email):\n        self.config = config\n\n    def connect(self):\n        print(f'User: {self.username}, Email: {self.email}')",
+            "category": "code"
+        },
+        {
+            "content": "def calculate_discount(api_url):\n    '''Fetch data from API endpoint'''\n    response = requests.get(api_url)\n    return response.json()\n\nclass DataProcessor:\n    def __init__(self, smtp_server):\n        self.server = smtp_server",
+            "category": "code"
+        },
+        {
+            "content": "try:\n    result = some_operation()\nexcept TimeoutError as e:\n    print('Timeout')",
+            "category": "code"
+        },
+        {
+            "content": "import {module}\n\ndef {function_name}():\n    {body}",
+            "category": "code"
+        },
+        {
+            "content": "try:\n    connection = db.connect()\nexcept TimeoutError as e:\n    print('Connection failed')",
+            "category": "code"
+        },
+        {
+            "content": "def process_data():\n    '''Analyze sales dataframe'''\n    print('Email sent')\n\nclass User:\n    def __init__(self, data):\n        self.data = data",
+            "category": "code"
+        },
+        {
+            "content": "class EmailSender:\n    def __init__(self, smtp_server):\n        self.config = config\n\n    def connect(self):\n        print('Report sent')",
+            "category": "code"
+        },
+        {
+            "content": "try:\n    data = load_data(file_path)\nexcept IOError as e:\n    print('Error occurred')",
+            "category": "code"
+        },
+        {
+            "content": "def analyze_sales():\n    '''Calculate discounted price'''\n    result = transform(input_data)\n    return result\n\nclass User:\n    def __init__(self, data):\n        self.username = username\n        self.email = email",
+            "category": "code"
+        },
+        {
+            "content": "def send_email(df):\n    print('Email sent')",
+            "category": "code"
+        },
+        {
+            "content": "class InventoryManager:\n    def __init__(self, config):\n        self.config = config\n\n    def update_inventory(self):\n        print('Logged out')",
+            "category": "code"
+        },
+        {
+            "content": "def fetch_data(input_data):\n    response = requests.get(api_url)\n    return response.json()",
+            "category": "code"
+        },
+        {
+            "content": "def process_data(df):\n    '''Calculate discounted price'''\n    print('Email sent')\n\nclass EmailSender:\n    def __init__(self, data):\n        self.server = smtp_server",
+            "category": "code"
+        },
+        {
+            "content": "import {module}\n\ndef {function_name}():\n    {body}",
+            "category": "code"
+        },
+        {
+            "content": "class DataProcessor:\n    def __init__(self, username, email):\n        self.config = config\n\n    def connect(self):\n        print('Report sent')",
+            "category": "code"
+        },
+        {
+            "content": "class EmailSender:\n    def __init__(self, inventory):\n        self.username = username\n        self.email = email\n\n    def display_info(self):\n        print(f'User: {self.username}, Email: {self.email}')",
+            "category": "code"
+        },
+        {
+            "content": "class EmailSender:\n    def __init__(self, inventory):\n        self.config = config\n\n    def update_inventory(self):\n        print('Logged out')",
+            "category": "code"
+        },
+        {
+            "content": "try:\n    connection = db.connect()\nexcept ValueError as e:\n    print('Timeout')",
+            "category": "code"
+        },
+        {
+            "content": "import {module}\n\ndef {function_name}():\n    {body}",
+            "category": "code"
+        },
+        {
+            "content": "class SalesReport:\n    def __init__(self, data):\n        self.inventory = inventory\n\n    def send_report(self):\n        print('Logged out')",
+            "category": "code"
+        },
+        {
+            "content": "class SalesReport:\n    def __init__(self, username, email):\n        self.server = smtp_server\n\n    def connect(self):\n        print('Report sent')",
+            "category": "code"
+        },
+        {
+            "content": "class EmailSender:\n    def __init__(self, username, email):\n        self.server = smtp_server\n\n    def connect(self):\n        print('Report sent')",
+            "category": "code"
+        },
+        {
+            "content": "try:\n    result = process()\nexcept ValueError as e:\n    print('I/O error')",
+            "category": "code"
+        },
+        {
+            "content": "try:\n    response = requests.get(url)\nexcept ValueError as e:\n    print('Connection failed')",
+            "category": "code"
+        },
+        {
+            "content": "def calculate_discount(price, discount_rate):\n    return price * (1 - discount_rate)",
+            "category": "code"
+        },
+        {
+            "content": "def process_data(api_url):\n    print('Email sent')",
+            "category": "code"
+        },
+        {
+            "content": "class EmailSender:\n    def __init__(self, smtp_server):\n        self.server = smtp_server\n\n    def send_report(self):\n        print('Logged out')",
+            "category": "code"
+        },
+        {
+            "content": "def analyze_sales(api_url):\n    result = transform(input_data)\n    return result",
+            "category": "code"
+        },
+        {
+            "content": "def send_email(api_url):\n    '''Send email notification'''\n    summary = df.describe()\n    return summary\n\nclass InventoryManager:\n    def __init__(self, inventory):\n        self.config = config",
+            "category": "code"
+        },
+        {
+            "content": "import {module}\n\ndef {function_name}():\n    {body}",
+            "category": "code"
+        },
+        {
+            "content": "def process_data(df):\n    summary = df.describe()\n    return summary",
+            "category": "code"
+        },
+        {
+            "content": "def send_email():\n    '''Analyze sales dataframe'''\n    response = requests.get(api_url)\n    return response.json()\n\nclass EmailSender:\n    def __init__(self, username, email):\n        self.inventory = inventory",
+            "category": "code"
+        },
+        {
+            "content": "try:\n    result = process()\nexcept TimeoutError as e:\n    print('I/O error')",
+            "category": "code"
+        },
+        {
+            "content": "def fetch_data(df):\n    summary = df.describe()\n    return summary",
+            "category": "code"
+        },
+        {
+            "content": "def process_data(price, discount_rate):\n    summary = df.describe()\n    return summary",
+            "category": "code"
+        },
+        {
+            "content": "def analyze_sales(input_data):\n    '''Analyze sales dataframe'''\n    summary = df.describe()\n    return summary\n\nclass SalesReport:\n    def __init__(self, username, email):\n        self.username = username\n        self.email = email",
+            "category": "code"
+        },
+        {
+            "content": "try:\n    response = requests.get(url)\nexcept Exception as e:\n    print(f'Value error: {e}')",
+            "category": "code"
+        },
+        {
+            "content": "def send_email():\n    '''Send email notification'''\n    response = requests.get(api_url)\n    return response.json()\n\nclass DataProcessor:\n    def __init__(self, smtp_server):\n        self.server = smtp_server",
+            "category": "code"
+        },
+        {
+            "content": "import {module}\n\ndef {function_name}():\n    {body}",
+            "category": "code"
+        },
+        {
+            "content": "try:\n    data = load_data(file_path)\nexcept IOError as e:\n    print('Connection failed')",
+            "category": "code"
+        },
+        {
+            "content": "def fetch_data():\n    return price * (1 - discount_rate)",
+            "category": "code"
+        },
+        {
+            "content": "try:\n    result = process()\nexcept Exception as e:\n    print('Timeout')",
+            "category": "code"
+        },
+        {
+            "content": "try:\n    connection = db.connect()\nexcept Exception as e:\n    print('Connection failed')",
+            "category": "code"
+        },
+        {
+            "content": "def process_data(api_url):\n    '''Calculate discounted price'''\n    response = requests.get(api_url)\n    return response.json()\n\nclass InventoryManager:\n    def __init__(self, smtp_server):\n        self.config = config",
+            "category": "code"
+        },
+        {
+            "content": "import {module}\n\ndef {function_name}():\n    {body}",
+            "category": "code"
+        },
+        {
+            "content": "import {module}\n\ndef {function_name}():\n    {body}",
+            "category": "code"
+        },
+        {
+            "content": "try:\n    connection = db.connect()\nexcept ConnectionError as e:\n    print('Error occurred')",
+            "category": "code"
+        },
+        {
+            "content": "def analyze_sales(df):\n    '''Process the input data and return results'''\n    result = transform(input_data)\n    return result\n\nclass DataProcessor:\n    def __init__(self, data):\n        self.server = smtp_server",
+            "category": "code"
+        },
+        {
+            "content": "def analyze_sales(df):\n    response = requests.get(api_url)\n    return response.json()",
+            "category": "code"
+        },
+        {
+            "content": "try:\n    data = load_data(file_path)\nexcept TimeoutError as e:\n    print('Connection failed')",
+            "category": "code"
+        },
+        {
+            "content": "try:\n    response = requests.get(url)\nexcept Exception as e:\n    print('Timeout')",
+            "category": "code"
+        },
+        {
+            "content": "try:\n    result = process()\nexcept ConnectionError as e:\n    print('I/O error')",
+            "category": "code"
+        },
+        {
+            "content": "class InventoryManager:\n    def __init__(self, inventory):\n        self.data = data\n\n    def update_inventory(self):\n        print('Inventory updated')",
+            "category": "code"
+        },
+        {
+            "content": "try:\n    connection = db.connect()\nexcept ValueError as e:\n    print('Timeout')",
+            "category": "code"
+        },
+        {
+            "content": "def process_data(api_url):\n    '''Send email notification'''\n    return price * (1 - discount_rate)\n\nclass DataProcessor:\n    def __init__(self, data):\n        self.data = data",
+            "category": "code"
+        },
+        {
+            "content": "def analyze_sales(api_url):\n    '''Fetch data from API endpoint'''\n    print('Email sent')\n\nclass InventoryManager:\n    def __init__(self, smtp_server):\n        self.inventory = inventory",
+            "category": "code"
+        },
+        {
+            "content": "def send_email(price, discount_rate):\n    '''Calculate discounted price'''\n    result = transform(input_data)\n    return result\n\nclass InventoryManager:\n    def __init__(self, config):\n        self.data = data",
+            "category": "code"
+        },
+        {
+            "content": "try:\n    connection = db.connect()\nexcept IOError as e:\n    print('Connection failed')",
+            "category": "code"
+        },
+        {
+            "content": "def calculate_discount():\n    response = requests.get(api_url)\n    return response.json()",
+            "category": "code"
+        },
+        {
+            "content": "class InventoryManager:\n    def __init__(self, data):\n        self.inventory = inventory\n\n    def send_report(self):\n        print('Inventory updated')",
+            "category": "code"
+        },
+        {
+            "content": "class EmailSender:\n    def __init__(self, data):\n        self.server = smtp_server\n\n    def send_report(self):\n        print('Connected')",
+            "category": "code"
+        },
+        {
+            "content": "def calculate_discount(df):\n    summary = df.describe()\n    return summary",
+            "category": "code"
+        },
+        {
+            "content": "class User:\n    def __init__(self, data):\n        self.username = username\n        self.email = email\n\n    def connect(self):\n        print('Logged out')",
+            "category": "code"
+        },
+        {
+            "content": "import {module}\n\ndef {function_name}():\n    {body}",
+            "category": "code"
+        },
+        {
+            "content": "import {module}\n\ndef {function_name}():\n    {body}",
+            "category": "code"
+        },
+        {
+            "content": "class EmailSender:\n    def __init__(self, inventory):\n        self.username = username\n        self.email = email\n\n    def logout(self):\n        print('Inventory updated')",
+            "category": "code"
+        },
+        {
+            "content": "import {module}\n\ndef {function_name}():\n    {body}",
+            "category": "code"
+        },
+        {
+            "content": "def fetch_data(api_url):\n    return price * (1 - discount_rate)",
+            "category": "code"
+        },
+        {
+            "content": "class InventoryManager:\n    def __init__(self, data):\n        self.config = config\n\n    def logout(self):\n        print('Inventory updated')",
+            "category": "code"
+        },
+        {
+            "content": "def analyze_sales(df):\n    '''Fetch data from API endpoint'''\n    print('Email sent')\n\nclass SalesReport:\n    def __init__(self, config):\n        self.server = smtp_server",
+            "category": "code"
+        },
+        {
+            "content": "def analyze_sales(price, discount_rate):\n    '''Send email notification'''\n    result = transform(input_data)\n    return result\n\nclass InventoryManager:\n    def __init__(self, smtp_server):\n        self.config = config",
+            "category": "code"
+        },
+        {
+            "content": "try:\n    response = requests.get(url)\nexcept ValueError as e:\n    print('Connection failed')",
+            "category": "code"
+        },
+        {
+            "content": "class SalesReport:\n    def __init__(self, inventory):\n        self.server = smtp_server\n\n    def display_info(self):\n        print('Connected')",
+            "category": "code"
+        },
+        {
+            "content": "class EmailSender:\n    def __init__(self, username, email):\n        self.config = config\n\n    def connect(self):\n        print('Report sent')",
+            "category": "code"
+        },
+        {
+            "content": "try:\n    connection = db.connect()\nexcept ConnectionError as e:\n    print('Timeout')",
+            "category": "code"
+        },
+        {
+            "content": "class EmailSender:\n    def __init__(self, config):\n        self.username = username\n        self.email = email\n\n    def logout(self):\n        print('Logged out')",
+            "category": "code"
+        },
+        {
+            "content": "def analyze_sales():\n    '''Calculate discounted price'''\n    response = requests.get(api_url)\n    return response.json()\n\nclass DataProcessor:\n    def __init__(self, smtp_server):\n        self.inventory = inventory",
+            "category": "code"
+        },
+        {
+            "content": "def calculate_discount(api_url):\n    '''Calculate discounted price'''\n    return price * (1 - discount_rate)\n\nclass DataProcessor:\n    def __init__(self, smtp_server):\n        self.inventory = inventory",
+            "category": "code"
+        },
+        {
+            "content": "def analyze_sales():\n    '''Analyze sales dataframe'''\n    return price * (1 - discount_rate)\n\nclass SalesReport:\n    def __init__(self, config):\n        self.server = smtp_server",
+            "category": "code"
+        },
+        {
+            "content": "class EmailSender:\n    def __init__(self, inventory):\n        self.server = smtp_server\n\n    def update_inventory(self):\n        print('Inventory updated')",
+            "category": "code"
+        },
+        {
+            "content": "try:\n    connection = db.connect()\nexcept ValueError as e:\n    print('Error occurred')",
+            "category": "code"
+        },
+        {
+            "content": "import {module}\n\ndef {function_name}():\n    {body}",
+            "category": "code"
+        },
+        {
+            "content": "try:\n    response = requests.get(url)\nexcept IOError as e:\n    print('I/O error')",
+            "category": "code"
+        },
+        {
+            "content": "def send_email(api_url):\n    '''Process the input data and return results'''\n    print('Email sent')\n\nclass DataProcessor:\n    def __init__(self, data):\n        self.config = config",
+            "category": "code"
+        },
+        {
+            "content": "UPDATE departments SET quantity = 70000 WHERE emp_id = 501;",
+            "category": "database"
+        },
+        {
+            "content": "DROP TABLE IF EXISTS products;\nCREATE TABLE products (\n    id INT PRIMARY KEY, name VARCHAR(100), email VARCHAR(100)\n);",
+            "category": "database"
+        },
+        {
+            "content": "INSERT INTO customers (dept_id INT, dept_name VARCHAR(50)) VALUES (1001, 23, '2025-03-15', 259.99);",
+            "category": "database"
+        },
+        {
+            "content": "ALTER TABLE employees ADD COLUMN date_of_birth DATE BOOLEAN;\n\nCREATE TABLE clients (\n    client_id INT PRIMARY KEY, client_name VARCHAR(100)\n);",
+            "category": "database"
+        },
+        {
+            "content": "DROP TABLE IF EXISTS departments;\nCREATE TABLE departments (\n    id INT PRIMARY KEY, name VARCHAR(100), email VARCHAR(100)\n);",
+            "category": "database"
+        },
+        {
+            "content": "CREATE TABLE departments (\n    dept_id INT, dept_name VARCHAR(50)\n);\n\nCREATE INDEX idx_order_date ON departments(product_name);",
+            "category": "database"
+        },
+        {
+            "content": "CREATE TABLE products (\n    dept_id INT, dept_name VARCHAR(50)\n);\n\nCREATE INDEX idx_dept_name ON products(emp_name);",
+            "category": "database"
+        },
+        {
+            "content": "ALTER TABLE products ADD COLUMN date_of_birth DATE TIMESTAMP;\n\nCREATE TABLE vendors (\n    project_id INT PRIMARY KEY, project_name VARCHAR(100)\n);",
+            "category": "database"
+        },
+        {
+            "content": "ALTER TABLE customers ADD COLUMN last_login TIMESTAMP DATE;\n\nCREATE TABLE teams (\n    project_id INT PRIMARY KEY, project_name VARCHAR(100)\n);",
+            "category": "database"
+        },
+        {
+            "content": "CREATE TABLE employees (\n    id INT PRIMARY KEY, name VARCHAR(100), email VARCHAR(100)\n);\n\nCREATE INDEX idx_emp_name ON employees(product_name);",
+            "category": "database"
+        },
+        {
+            "content": "ALTER TABLE orders ADD COLUMN address VARCHAR(255) VARCHAR(15);\n\nCREATE TABLE projects (\n    vendor_id INT PRIMARY KEY, vendor_name VARCHAR(100)\n);",
+            "category": "database"
+        },
+        {
+            "content": "ALTER TABLE products ADD COLUMN address VARCHAR(255) DATE;\n\nCREATE TABLE departments (\n    client_id INT PRIMARY KEY, client_name VARCHAR(100)\n);",
+            "category": "database"
+        },
+        {
+            "content": "UPDATE employees SET email = 70000 WHERE product_id = 2001;",
+            "category": "database"
+        },
+        {
+            "content": "ALTER TABLE departments ADD COLUMN phone_number VARCHAR(15) TIMESTAMP;\n\nCREATE TABLE teams (\n    vendor_id INT PRIMARY KEY, vendor_name VARCHAR(100)\n);",
+            "category": "database"
+        },
+        {
+            "content": "CREATE TABLE employees (\n    product_id INT, product_name VARCHAR(100), price DECIMAL(10,2)\n);\n\nCREATE INDEX idx_emp_name ON employees(product_name);",
+            "category": "database"
+        },
+        {
+            "content": "DROP TABLE IF EXISTS employees;\nCREATE TABLE employees (\n    product_id INT, product_name VARCHAR(100), price DECIMAL(10,2)\n);",
+            "category": "database"
+        },
+        {
+            "content": "DROP TABLE IF EXISTS customers;\nCREATE TABLE customers (\n    emp_id INT, emp_name VARCHAR(50), salary DECIMAL(10,2)\n);",
+            "category": "database"
+        },
+        {
+            "content": "CREATE TABLE products (\n    id INT PRIMARY KEY, name VARCHAR(100), email VARCHAR(100)\n);\n\nCREATE INDEX idx_emp_name ON products(email);",
+            "category": "database"
+        },
+        {
+            "content": "CREATE TABLE departments (\n    dept_id INT, dept_name VARCHAR(50)\n);\n\nCREATE INDEX idx_order_date ON departments(dept_name);",
+            "category": "database"
+        },
+        {
+            "content": "UPDATE products SET price = 1500 WHERE emp_id = 501;",
+            "category": "database"
+        },
+        {
+            "content": "INSERT INTO products (dept_id INT, dept_name VARCHAR(50)) VALUES (501, 'Alice', 60000);",
+            "category": "database"
+        },
+        {
+            "content": "UPDATE orders SET email = 70000 WHERE dept_id = 1;",
+            "category": "database"
+        },
+        {
+            "content": "INSERT INTO products (order_id INT, customer_id INT, order_date DATE, amount DECIMAL(10,2)) VALUES (1001, 23, '2025-03-15', 259.99);",
+            "category": "database"
+        },
+        {
+            "content": "UPDATE employees SET quantity = 'user@example.com' WHERE dept_id = 1;",
+            "category": "database"
+        },
+        {
+            "content": "ALTER TABLE customers ADD COLUMN email_verified BOOLEAN BOOLEAN;\n\nCREATE TABLE teams (\n    vendor_id INT PRIMARY KEY, vendor_name VARCHAR(100)\n);",
+            "category": "database"
+        },
+        {
+            "content": "CREATE TABLE customers (\n    id INT PRIMARY KEY, name VARCHAR(100), email VARCHAR(100)\n);\n\nCREATE INDEX idx_emp_name ON customers(email);",
+            "category": "database"
+        },
+        {
+            "content": "INSERT INTO departments (order_id INT, customer_id INT, order_date DATE, amount DECIMAL(10,2)) VALUES (2001, 'Laptop', 1200.00);",
+            "category": "database"
+        },
+        {
+            "content": "DROP TABLE IF EXISTS products;\nCREATE TABLE products (\n    id INT PRIMARY KEY, name VARCHAR(100), email VARCHAR(100)\n);",
+            "category": "database"
+        },
+        {
+            "content": "DROP TABLE IF EXISTS departments;\nCREATE TABLE departments (\n    emp_id INT, emp_name VARCHAR(50), salary DECIMAL(10,2)\n);",
+            "category": "database"
+        },
+        {
+            "content": "DROP TABLE IF EXISTS departments;\nCREATE TABLE departments (\n    emp_id INT, emp_name VARCHAR(50), salary DECIMAL(10,2)\n);",
+            "category": "database"
+        },
+        {
+            "content": "DROP TABLE IF EXISTS employees;\nCREATE TABLE employees (\n    id INT PRIMARY KEY, name VARCHAR(100), email VARCHAR(100)\n);",
+            "category": "database"
+        },
+        {
+            "content": "ALTER TABLE products ADD COLUMN phone_number VARCHAR(15) VARCHAR(255);\n\nCREATE TABLE projects (\n    project_id INT PRIMARY KEY, project_name VARCHAR(100)\n);",
+            "category": "database"
+        },
+        {
+            "content": "DROP TABLE IF EXISTS orders;\nCREATE TABLE orders (\n    dept_id INT, dept_name VARCHAR(50)\n);",
+            "category": "database"
+        },
+        {
+            "content": "UPDATE products SET price = 300 WHERE product_id = 2001;",
+            "category": "database"
+        },
+        {
+            "content": "INSERT INTO departments (order_id INT, customer_id INT, order_date DATE, amount DECIMAL(10,2)) VALUES (1001, 23, '2025-03-15', 259.99);",
+            "category": "database"
+        },
+        {
+            "content": "DROP TABLE IF EXISTS departments;\nCREATE TABLE departments (\n    order_id INT, customer_id INT, order_date DATE, amount DECIMAL(10,2)\n);",
+            "category": "database"
+        },
+        {
+            "content": "ALTER TABLE employees ADD COLUMN email_verified BOOLEAN VARCHAR(15);\n\nCREATE TABLE projects (\n    team_id INT PRIMARY KEY, team_name VARCHAR(50)\n);",
+            "category": "database"
+        },
+        {
+            "content": "DROP TABLE IF EXISTS orders;\nCREATE TABLE orders (\n    dept_id INT, dept_name VARCHAR(50)\n);",
+            "category": "database"
+        },
+        {
+            "content": "ALTER TABLE departments ADD COLUMN date_of_birth DATE BOOLEAN;\n\nCREATE TABLE departments (\n    dept_id INT PRIMARY KEY, dept_name VARCHAR(50)\n);",
+            "category": "database"
+        },
+        {
+            "content": "CREATE TABLE departments (\n    emp_id INT, emp_name VARCHAR(50), salary DECIMAL(10,2)\n);\n\nCREATE INDEX idx_product_name ON departments(dept_name);",
+            "category": "database"
+        },
+        {
+            "content": "INSERT INTO products (product_id INT, product_name VARCHAR(100), price DECIMAL(10,2)) VALUES (501, 'Alice', 60000);",
+            "category": "database"
+        },
+        {
+            "content": "UPDATE products SET quantity = 'active' WHERE emp_id = 501;",
+            "category": "database"
+        },
+        {
+            "content": "DROP TABLE IF EXISTS departments;\nCREATE TABLE departments (\n    id INT PRIMARY KEY, name VARCHAR(100), email VARCHAR(100)\n);",
+            "category": "database"
+        },
+        {
+            "content": "INSERT INTO orders (dept_id INT, dept_name VARCHAR(50)) VALUES (2001, 'Laptop', 1200.00);",
+            "category": "database"
+        },
+        {
+            "content": "CREATE TABLE orders (\n    id INT PRIMARY KEY, name VARCHAR(100), email VARCHAR(100)\n);\n\nCREATE INDEX idx_order_date ON orders(dept_name);",
+            "category": "database"
+        },
+        {
+            "content": "DROP TABLE IF EXISTS customers;\nCREATE TABLE customers (\n    order_id INT, customer_id INT, order_date DATE, amount DECIMAL(10,2)\n);",
+            "category": "database"
+        },
+        {
+            "content": "UPDATE departments SET salary = 'active' WHERE order_id = 1001;",
+            "category": "database"
+        },
+        {
+            "content": "CREATE TABLE departments (\n    order_id INT, customer_id INT, order_date DATE, amount DECIMAL(10,2)\n);\n\nCREATE INDEX idx_order_date ON departments(order_date);",
+            "category": "database"
+        },
+        {
+            "content": "INSERT INTO departments (order_id INT, customer_id INT, order_date DATE, amount DECIMAL(10,2)) VALUES (1001, 23, '2025-03-15', 259.99);",
+            "category": "database"
+        },
+        {
+            "content": "ALTER TABLE orders ADD COLUMN email_verified BOOLEAN TIMESTAMP;\n\nCREATE TABLE teams (\n    dept_id INT PRIMARY KEY, dept_name VARCHAR(50)\n);",
+            "category": "database"
+        },
+        {
+            "content": "CREATE TABLE customers (\n    emp_id INT, emp_name VARCHAR(50), salary DECIMAL(10,2)\n);\n\nCREATE INDEX idx_emp_name ON customers(order_date);",
+            "category": "database"
+        },
+        {
+            "content": "ALTER TABLE departments ADD COLUMN address VARCHAR(255) DATE;\n\nCREATE TABLE departments (\n    project_id INT PRIMARY KEY, project_name VARCHAR(100)\n);",
+            "category": "database"
+        },
+        {
+            "content": "CREATE TABLE customers (\n    id INT PRIMARY KEY, name VARCHAR(100), email VARCHAR(100)\n);\n\nCREATE INDEX idx_product_name ON customers(product_name);",
+            "category": "database"
+        },
+        {
+            "content": "DROP TABLE IF EXISTS products;\nCREATE TABLE products (\n    product_id INT, product_name VARCHAR(100), price DECIMAL(10,2)\n);",
+            "category": "database"
+        },
+        {
+            "content": "UPDATE customers SET email = 1500 WHERE emp_id = 501;",
+            "category": "database"
+        },
+        {
+            "content": "DROP TABLE IF EXISTS departments;\nCREATE TABLE departments (\n    dept_id INT, dept_name VARCHAR(50)\n);",
+            "category": "database"
+        },
+        {
+            "content": "UPDATE orders SET quantity = 'user@example.com' WHERE dept_id = 1;",
+            "category": "database"
+        },
+        {
+            "content": "INSERT INTO products (dept_id INT, dept_name VARCHAR(50)) VALUES (1, 'John Doe', 'john@example.com');",
+            "category": "database"
+        },
+        {
+            "content": "INSERT INTO customers (order_id INT, customer_id INT, order_date DATE, amount DECIMAL(10,2)) VALUES (1, 'John Doe', 'john@example.com');",
+            "category": "database"
+        },
+        {
+            "content": "ALTER TABLE orders ADD COLUMN date_of_birth DATE VARCHAR(255);\n\nCREATE TABLE departments (\n    vendor_id INT PRIMARY KEY, vendor_name VARCHAR(100)\n);",
+            "category": "database"
+        },
+        {
+            "content": "INSERT INTO products (emp_id INT, emp_name VARCHAR(50), salary DECIMAL(10,2)) VALUES (1001, 23, '2025-03-15', 259.99);",
+            "category": "database"
+        },
+        {
+            "content": "UPDATE departments SET salary = 'active' WHERE dept_id = 1;",
+            "category": "database"
+        },
+        {
+            "content": "ALTER TABLE customers ADD COLUMN address VARCHAR(255) VARCHAR(15);\n\nCREATE TABLE teams (\n    vendor_id INT PRIMARY KEY, vendor_name VARCHAR(100)\n);",
+            "category": "database"
+        },
+        {
+            "content": "ALTER TABLE products ADD COLUMN address VARCHAR(255) DATE;\n\nCREATE TABLE departments (\n    project_id INT PRIMARY KEY, project_name VARCHAR(100)\n);",
+            "category": "database"
+        },
+        {
+            "content": "UPDATE products SET salary = 1500 WHERE emp_id = 501;",
+            "category": "database"
+        },
+        {
+            "content": "UPDATE employees SET email = 'active' WHERE order_id = 1001;",
+            "category": "database"
+        },
+        {
+            "content": "CREATE TABLE employees (\n    product_id INT, product_name VARCHAR(100), price DECIMAL(10,2)\n);\n\nCREATE INDEX idx_order_date ON employees(dept_name);",
+            "category": "database"
+        },
+        {
+            "content": "UPDATE departments SET quantity = 'active' WHERE dept_id = 1;",
+            "category": "database"
+        },
+        {
+            "content": "ALTER TABLE employees ADD COLUMN email_verified BOOLEAN VARCHAR(255);\n\nCREATE TABLE teams (\n    vendor_id INT PRIMARY KEY, vendor_name VARCHAR(100)\n);",
+            "category": "database"
+        },
+        {
+            "content": "UPDATE customers SET email = 300 WHERE dept_id = 1;",
+            "category": "database"
+        },
+        {
+            "content": "UPDATE orders SET email = 'active' WHERE emp_id = 501;",
+            "category": "database"
+        },
+        {
+            "content": "DROP TABLE IF EXISTS customers;\nCREATE TABLE customers (\n    id INT PRIMARY KEY, name VARCHAR(100), email VARCHAR(100)\n);",
+            "category": "database"
+        },
+        {
+            "content": "INSERT INTO employees (dept_id INT, dept_name VARCHAR(50)) VALUES (2001, 'Laptop', 1200.00);",
+            "category": "database"
+        },
+        {
+            "content": "CREATE TABLE departments (\n    product_id INT, product_name VARCHAR(100), price DECIMAL(10,2)\n);\n\nCREATE INDEX idx_order_date ON departments(emp_name);",
+            "category": "database"
+        },
+        {
+            "content": "ALTER TABLE orders ADD COLUMN address VARCHAR(255) TIMESTAMP;\n\nCREATE TABLE vendors (\n    client_id INT PRIMARY KEY, client_name VARCHAR(100)\n);",
+            "category": "database"
+        },
+        {
+            "content": "UPDATE products SET quantity = 300 WHERE dept_id = 1;",
+            "category": "database"
+        },
+        {
+            "content": "CREATE TABLE orders (\n    id INT PRIMARY KEY, name VARCHAR(100), email VARCHAR(100)\n);\n\nCREATE INDEX idx_order_date ON orders(emp_name);",
+            "category": "database"
+        },
+        {
+            "content": "CREATE TABLE departments (\n    id INT PRIMARY KEY, name VARCHAR(100), email VARCHAR(100)\n);\n\nCREATE INDEX idx_email ON departments(product_name);",
+            "category": "database"
+        },
+        {
+            "content": "CREATE TABLE employees (\n    id INT PRIMARY KEY, name VARCHAR(100), email VARCHAR(100)\n);\n\nCREATE INDEX idx_product_name ON employees(email);",
+            "category": "database"
+        },
+        {
+            "content": "CREATE TABLE orders (\n    product_id INT, product_name VARCHAR(100), price DECIMAL(10,2)\n);\n\nCREATE INDEX idx_email ON orders(emp_name);",
+            "category": "database"
+        },
+        {
+            "content": "UPDATE orders SET price = 1500 WHERE emp_id = 501;",
+            "category": "database"
+        },
+        {
+            "content": "CREATE TABLE employees (\n    id INT PRIMARY KEY, name VARCHAR(100), email VARCHAR(100)\n);\n\nCREATE INDEX idx_emp_name ON employees(order_date);",
+            "category": "database"
+        },
+        {
+            "content": "UPDATE orders SET status = 70000 WHERE order_id = 1001;",
+            "category": "database"
+        },
+        {
+            "content": "DROP TABLE IF EXISTS employees;\nCREATE TABLE employees (\n    order_id INT, customer_id INT, order_date DATE, amount DECIMAL(10,2)\n);",
+            "category": "database"
+        },
+        {
+            "content": "UPDATE departments SET status = 70000 WHERE emp_id = 501;",
+            "category": "database"
+        },
+        {
+            "content": "DROP TABLE IF EXISTS products;\nCREATE TABLE products (\n    dept_id INT, dept_name VARCHAR(50)\n);",
+            "category": "database"
+        },
+        {
+            "content": "UPDATE orders SET price = 'active' WHERE emp_id = 501;",
+            "category": "database"
+        },
+        {
+            "content": "ALTER TABLE orders ADD COLUMN address VARCHAR(255) BOOLEAN;\n\nCREATE TABLE clients (\n    project_id INT PRIMARY KEY, project_name VARCHAR(100)\n);",
+            "category": "database"
+        },
+        {
+            "content": "CREATE TABLE customers (\n    dept_id INT, dept_name VARCHAR(50)\n);\n\nCREATE INDEX idx_email ON customers(emp_name);",
+            "category": "database"
+        },
+        {
+            "content": "ALTER TABLE departments ADD COLUMN date_of_birth DATE VARCHAR(255);\n\nCREATE TABLE teams (\n    dept_id INT PRIMARY KEY, dept_name VARCHAR(50)\n);",
+            "category": "database"
+        },
+        {
+            "content": "INSERT INTO products (dept_id INT, dept_name VARCHAR(50)) VALUES (501, 'Alice', 60000);",
+            "category": "database"
+        },
+        {
+            "content": "ALTER TABLE customers ADD COLUMN address VARCHAR(255) VARCHAR(255);\n\nCREATE TABLE vendors (\n    vendor_id INT PRIMARY KEY, vendor_name VARCHAR(100)\n);",
+            "category": "database"
+        },
+        {
+            "content": "ALTER TABLE departments ADD COLUMN email_verified BOOLEAN DATE;\n\nCREATE TABLE clients (\n    team_id INT PRIMARY KEY, team_name VARCHAR(50)\n);",
+            "category": "database"
+        },
+        {
+            "content": "UPDATE departments SET email = 1500 WHERE dept_id = 1;",
+            "category": "database"
+        },
+        {
+            "content": "INSERT INTO departments (order_id INT, customer_id INT, order_date DATE, amount DECIMAL(10,2)) VALUES (1, 'Sales');",
+            "category": "database"
+        },
+        {
+            "content": "INSERT INTO orders (order_id INT, customer_id INT, order_date DATE, amount DECIMAL(10,2)) VALUES (1, 'John Doe', 'john@example.com');",
+            "category": "database"
+        },
+        {
+            "content": "DROP TABLE IF EXISTS products;\nCREATE TABLE products (\n    product_id INT, product_name VARCHAR(100), price DECIMAL(10,2)\n);",
+            "category": "database"
+        },
+        {
+            "content": "UPDATE customers SET price = 'user@example.com' WHERE order_id = 1001;",
+            "category": "database"
+        },
+        {
+            "content": "CREATE TABLE products (\n    product_id INT, product_name VARCHAR(100), price DECIMAL(10,2)\n);\n\nCREATE INDEX idx_dept_name ON products(dept_name);",
+            "category": "database"
+        },
+        {
+            "content": "ALTER TABLE customers ADD COLUMN date_of_birth DATE TIMESTAMP;\n\nCREATE TABLE clients (\n    vendor_id INT PRIMARY KEY, vendor_name VARCHAR(100)\n);",
+            "category": "database"
+        },
+        {
+            "content": "DROP TABLE IF EXISTS products;\nCREATE TABLE products (\n    id INT PRIMARY KEY, name VARCHAR(100), email VARCHAR(100)\n);",
+            "category": "database"
+        },
+        {
+            "content": "UPDATE orders SET email = 'user@example.com' WHERE dept_id = 1;",
+            "category": "database"
+        },
+        {
+            "content": "INSERT INTO orders (emp_id INT, emp_name VARCHAR(50), salary DECIMAL(10,2)) VALUES (1001, 23, '2025-03-15', 259.99);",
+            "category": "database"
+        },
+        {
+            "content": "UPDATE orders SET email = 70000 WHERE user_id = 42;",
+            "category": "database"
+        },
+        {
+            "content": "UPDATE employees SET status = 'active' WHERE emp_id = 501;",
+            "category": "database"
+        },
+        {
+            "content": "INSERT INTO orders (emp_id INT, emp_name VARCHAR(50), salary DECIMAL(10,2)) VALUES (1001, 23, '2025-03-15', 259.99);",
+            "category": "database"
+        },
+        {
+            "content": "INSERT INTO employees (dept_id INT, dept_name VARCHAR(50)) VALUES (1001, 23, '2025-03-15', 259.99);",
+            "category": "database"
+        },
+        {
+            "content": "CREATE TABLE departments (\n    emp_id INT, emp_name VARCHAR(50), salary DECIMAL(10,2)\n);\n\nCREATE INDEX idx_product_name ON departments(emp_name);",
+            "category": "database"
+        },
+        {
+            "content": "DROP TABLE IF EXISTS employees;\nCREATE TABLE employees (\n    order_id INT, customer_id INT, order_date DATE, amount DECIMAL(10,2)\n);",
+            "category": "database"
+        },
+        {
+            "content": "INSERT INTO customers (product_id INT, product_name VARCHAR(100), price DECIMAL(10,2)) VALUES (1, 'Sales');",
+            "category": "database"
+        },
+        {
+            "content": "Compressed folder of all project resources including documents, code, and media files.",
+            "category": "archive"
+        },
+        {
+            "content": "Tarball archive of web application assets including HTML, CSS, JavaScript files, and server-side scripts for deployment.",
+            "category": "archive"
+        },
+        {
+            "content": "Compressed folder of all project resources including documents, code, and media files.",
+            "category": "archive"
+        },
+        {
+            "content": "Compressed folder of all project resources including documents, code, and media files.",
+            "category": "archive"
+        },
+        {
+            "content": "Archive of database backups including user profiles, transaction logs, and audit trails.",
+            "category": "archive"
+        },
+        {
+            "content": "Compressed folder of all project resources including documents, code, and media files.",
+            "category": "archive"
+        },
+        {
+            "content": "ZIP archive containing the Q2 financial reports, project documentation, and source code snapshots for the client deliverables.",
+            "category": "archive"
+        },
+        {
+            "content": "Tarball archive of web application assets including HTML, CSS, JavaScript files, and server-side scripts for deployment.",
+            "category": "archive"
+        },
+        {
+            "content": "Tarball archive of web application assets including HTML, CSS, JavaScript files, and server-side scripts for deployment.",
+            "category": "archive"
+        },
+        {
+            "content": "Compressed backup of the marketing campaign assets: images, videos, presentation decks, and tracking spreadsheets.",
+            "category": "archive"
+        },
+        {
+            "content": "Archive of database backups including user profiles, transaction logs, and audit trails.",
+            "category": "archive"
+        },
+        {
+            "content": "Compressed folder of all project resources including documents, code, and media files.",
+            "category": "archive"
+        },
+        {
+            "content": "Archive of database backups including user profiles, transaction logs, and audit trails.",
+            "category": "archive"
+        },
+        {
+            "content": "Archive of database backups including user profiles, transaction logs, and audit trails.",
+            "category": "archive"
+        },
+        {
+            "content": "Compressed backup of the marketing campaign assets: images, videos, presentation decks, and tracking spreadsheets.",
+            "category": "archive"
+        },
+        {
+            "content": "Compressed folder of all project resources including documents, code, and media files.",
+            "category": "archive"
+        },
+        {
+            "content": "Tarball archive of web application assets including HTML, CSS, JavaScript files, and server-side scripts for deployment.",
+            "category": "archive"
+        },
+        {
+            "content": "ZIP archive containing the Q2 financial reports, project documentation, and source code snapshots for the client deliverables.",
+            "category": "archive"
+        },
+        {
+            "content": "Tarball archive of web application assets including HTML, CSS, JavaScript files, and server-side scripts for deployment.",
+            "category": "archive"
+        },
+        {
+            "content": "Compressed folder of all project resources including documents, code, and media files.",
+            "category": "archive"
+        },
+        {
+            "content": "Archive of database backups including user profiles, transaction logs, and audit trails.",
+            "category": "archive"
+        },
+        {
+            "content": "Tarball archive of web application assets including HTML, CSS, JavaScript files, and server-side scripts for deployment.",
+            "category": "archive"
+        },
+        {
+            "content": "Tarball archive of web application assets including HTML, CSS, JavaScript files, and server-side scripts for deployment.",
+            "category": "archive"
+        },
+        {
+            "content": "Compressed folder of all project resources including documents, code, and media files.",
+            "category": "archive"
+        },
+        {
+            "content": "Archive of database backups including user profiles, transaction logs, and audit trails.",
+            "category": "archive"
+        },
+        {
+            "content": "Tarball archive of web application assets including HTML, CSS, JavaScript files, and server-side scripts for deployment.",
+            "category": "archive"
+        },
+        {
+            "content": "ZIP archive containing the Q4 financial reports, project documentation, and source code snapshots for the client deliverables.",
+            "category": "archive"
+        },
+        {
+            "content": "ZIP archive containing the Q4 financial reports, project documentation, and source code snapshots for the client deliverables.",
+            "category": "archive"
+        },
+        {
+            "content": "Archive of database backups including user profiles, transaction logs, and audit trails.",
+            "category": "archive"
+        },
+        {
+            "content": "Archive of database backups including user profiles, transaction logs, and audit trails.",
+            "category": "archive"
+        },
+        {
+            "content": "Archive of database backups including user profiles, transaction logs, and audit trails.",
+            "category": "archive"
+        },
+        {
+            "content": "Tarball archive of web application assets including HTML, CSS, JavaScript files, and server-side scripts for deployment.",
+            "category": "archive"
+        },
+        {
+            "content": "Tarball archive of web application assets including HTML, CSS, JavaScript files, and server-side scripts for deployment.",
+            "category": "archive"
+        },
+        {
+            "content": "Archive of database backups including user profiles, transaction logs, and audit trails.",
+            "category": "archive"
+        },
+        {
+            "content": "Tarball archive of web application assets including HTML, CSS, JavaScript files, and server-side scripts for deployment.",
+            "category": "archive"
+        },
+        {
+            "content": "Tarball archive of web application assets including HTML, CSS, JavaScript files, and server-side scripts for deployment.",
+            "category": "archive"
+        },
+        {
+            "content": "Compressed folder of all project resources including documents, code, and media files.",
+            "category": "archive"
+        },
+        {
+            "content": "Compressed backup of the marketing campaign assets: images, videos, presentation decks, and tracking spreadsheets.",
+            "category": "archive"
+        },
+        {
+            "content": "Compressed folder of all project resources including documents, code, and media files.",
+            "category": "archive"
+        },
+        {
+            "content": "Tarball archive of web application assets including HTML, CSS, JavaScript files, and server-side scripts for deployment.",
+            "category": "archive"
+        },
+        {
+            "content": "ZIP archive containing the Q2 financial reports, project documentation, and source code snapshots for the client deliverables.",
+            "category": "archive"
+        },
+        {
+            "content": "Archive of database backups including user profiles, transaction logs, and audit trails.",
+            "category": "archive"
+        },
+        {
+            "content": "Tarball archive of web application assets including HTML, CSS, JavaScript files, and server-side scripts for deployment.",
+            "category": "archive"
+        },
+        {
+            "content": "Archive of database backups including user profiles, transaction logs, and audit trails.",
+            "category": "archive"
+        },
+        {
+            "content": "Archive of database backups including user profiles, transaction logs, and audit trails.",
+            "category": "archive"
+        },
+        {
+            "content": "ZIP archive containing the Q4 financial reports, project documentation, and source code snapshots for the client deliverables.",
+            "category": "archive"
+        },
+        {
+            "content": "Compressed backup of the marketing campaign assets: images, videos, presentation decks, and tracking spreadsheets.",
+            "category": "archive"
+        },
+        {
+            "content": "Tarball archive of web application assets including HTML, CSS, JavaScript files, and server-side scripts for deployment.",
+            "category": "archive"
+        },
+        {
+            "content": "Tarball archive of web application assets including HTML, CSS, JavaScript files, and server-side scripts for deployment.",
+            "category": "archive"
+        },
+        {
+            "content": "Archive of database backups including user profiles, transaction logs, and audit trails.",
+            "category": "archive"
+        },
+        {
+            "content": "Compressed backup of the marketing campaign assets: images, videos, presentation decks, and tracking spreadsheets.",
+            "category": "archive"
+        },
+        {
+            "content": "Compressed backup of the marketing campaign assets: images, videos, presentation decks, and tracking spreadsheets.",
+            "category": "archive"
+        },
+        {
+            "content": "Compressed backup of the marketing campaign assets: images, videos, presentation decks, and tracking spreadsheets.",
+            "category": "archive"
+        },
+        {
+            "content": "Tarball archive of web application assets including HTML, CSS, JavaScript files, and server-side scripts for deployment.",
+            "category": "archive"
+        },
+        {
+            "content": "Compressed folder of all project resources including documents, code, and media files.",
+            "category": "archive"
+        },
+        {
+            "content": "Compressed folder of all project resources including documents, code, and media files.",
+            "category": "archive"
+        },
+        {
+            "content": "Compressed folder of all project resources including documents, code, and media files.",
+            "category": "archive"
+        },
+        {
+            "content": "ZIP archive containing the Q2 financial reports, project documentation, and source code snapshots for the client deliverables.",
+            "category": "archive"
+        },
+        {
+            "content": "ZIP archive containing the Q3 financial reports, project documentation, and source code snapshots for the client deliverables.",
+            "category": "archive"
+        },
+        {
+            "content": "Tarball archive of web application assets including HTML, CSS, JavaScript files, and server-side scripts for deployment.",
+            "category": "archive"
+        },
+        {
+            "content": "Archive of database backups including user profiles, transaction logs, and audit trails.",
+            "category": "archive"
+        },
+        {
+            "content": "Archive of database backups including user profiles, transaction logs, and audit trails.",
+            "category": "archive"
+        },
+        {
+            "content": "Tarball archive of web application assets including HTML, CSS, JavaScript files, and server-side scripts for deployment.",
+            "category": "archive"
+        },
+        {
+            "content": "ZIP archive containing the Q4 financial reports, project documentation, and source code snapshots for the client deliverables.",
+            "category": "archive"
+        },
+        {
+            "content": "ZIP archive containing the Q4 financial reports, project documentation, and source code snapshots for the client deliverables.",
+            "category": "archive"
+        },
+        {
+            "content": "Compressed backup of the marketing campaign assets: images, videos, presentation decks, and tracking spreadsheets.",
+            "category": "archive"
+        },
+        {
+            "content": "Compressed backup of the marketing campaign assets: images, videos, presentation decks, and tracking spreadsheets.",
+            "category": "archive"
+        },
+        {
+            "content": "Tarball archive of web application assets including HTML, CSS, JavaScript files, and server-side scripts for deployment.",
+            "category": "archive"
+        },
+        {
+            "content": "Archive of database backups including user profiles, transaction logs, and audit trails.",
+            "category": "archive"
+        },
+        {
+            "content": "Archive of database backups including user profiles, transaction logs, and audit trails.",
+            "category": "archive"
+        },
+        {
+            "content": "ZIP archive containing the Q4 financial reports, project documentation, and source code snapshots for the client deliverables.",
+            "category": "archive"
+        },
+        {
+            "content": "Compressed backup of the marketing campaign assets: images, videos, presentation decks, and tracking spreadsheets.",
+            "category": "archive"
+        },
+        {
+            "content": "Archive of database backups including user profiles, transaction logs, and audit trails.",
+            "category": "archive"
+        },
+        {
+            "content": "Compressed folder of all project resources including documents, code, and media files.",
+            "category": "archive"
+        },
+        {
+            "content": "Compressed folder of all project resources including documents, code, and media files.",
+            "category": "archive"
+        },
+        {
+            "content": "ZIP archive containing the Q2 financial reports, project documentation, and source code snapshots for the client deliverables.",
+            "category": "archive"
+        },
+        {
+            "content": "Compressed backup of the marketing campaign assets: images, videos, presentation decks, and tracking spreadsheets.",
+            "category": "archive"
+        },
+        {
+            "content": "ZIP archive containing the Q2 financial reports, project documentation, and source code snapshots for the client deliverables.",
+            "category": "archive"
+        },
+        {
+            "content": "Compressed backup of the marketing campaign assets: images, videos, presentation decks, and tracking spreadsheets.",
+            "category": "archive"
+        },
+        {
+            "content": "Archive of database backups including user profiles, transaction logs, and audit trails.",
+            "category": "archive"
+        },
+        {
+            "content": "ZIP archive containing the Q3 financial reports, project documentation, and source code snapshots for the client deliverables.",
+            "category": "archive"
+        },
+        {
+            "content": "Tarball archive of web application assets including HTML, CSS, JavaScript files, and server-side scripts for deployment.",
+            "category": "archive"
+        },
+        {
+            "content": "Tarball archive of web application assets including HTML, CSS, JavaScript files, and server-side scripts for deployment.",
+            "category": "archive"
+        },
+        {
+            "content": "Tarball archive of web application assets including HTML, CSS, JavaScript files, and server-side scripts for deployment.",
+            "category": "archive"
+        },
+        {
+            "content": "ZIP archive containing the Q1 financial reports, project documentation, and source code snapshots for the client deliverables.",
+            "category": "archive"
+        },
+        {
+            "content": "ZIP archive containing the Q3 financial reports, project documentation, and source code snapshots for the client deliverables.",
+            "category": "archive"
+        },
+        {
+            "content": "ZIP archive containing the Q4 financial reports, project documentation, and source code snapshots for the client deliverables.",
+            "category": "archive"
+        },
+        {
+            "content": "Archive of database backups including user profiles, transaction logs, and audit trails.",
+            "category": "archive"
+        },
+        {
+            "content": "Compressed backup of the marketing campaign assets: images, videos, presentation decks, and tracking spreadsheets.",
+            "category": "archive"
+        },
+        {
+            "content": "Tarball archive of web application assets including HTML, CSS, JavaScript files, and server-side scripts for deployment.",
+            "category": "archive"
+        },
+        {
+            "content": "Compressed folder of all project resources including documents, code, and media files.",
+            "category": "archive"
+        },
+        {
+            "content": "Compressed folder of all project resources including documents, code, and media files.",
+            "category": "archive"
+        },
+        {
+            "content": "Archive of database backups including user profiles, transaction logs, and audit trails.",
+            "category": "archive"
+        },
+        {
+            "content": "ZIP archive containing the Q4 financial reports, project documentation, and source code snapshots for the client deliverables.",
+            "category": "archive"
+        },
+        {
+            "content": "Archive of database backups including user profiles, transaction logs, and audit trails.",
+            "category": "archive"
+        },
+        {
+            "content": "Compressed folder of all project resources including documents, code, and media files.",
+            "category": "archive"
+        },
+        {
+            "content": "Compressed folder of all project resources including documents, code, and media files.",
+            "category": "archive"
+        },
+        {
+            "content": "Tarball archive of web application assets including HTML, CSS, JavaScript files, and server-side scripts for deployment.",
+            "category": "archive"
+        },
+        {
+            "content": "Compressed backup of the marketing campaign assets: images, videos, presentation decks, and tracking spreadsheets.",
+            "category": "archive"
+        },
+        {
+            "content": "Archive of database backups including user profiles, transaction logs, and audit trails.",
+            "category": "archive"
+        },
+        {
+            "content": "ZIP archive containing the Q3 financial reports, project documentation, and source code snapshots for the client deliverables.",
+            "category": "archive"
+        },
+        {
+            "content": "Tarball archive of web application assets including HTML, CSS, JavaScript files, and server-side scripts for deployment.",
+            "category": "archive"
+        },
+        {
+            "content": "Archive of database backups including user profiles, transaction logs, and audit trails.",
+            "category": "archive"
+        },
+        {
+            "content": "Archive of database backups including user profiles, transaction logs, and audit trails.",
+            "category": "archive"
+        },
+        {
+            "content": "Compressed folder of all project resources including documents, code, and media files.",
+            "category": "archive"
+        },
+        {
+            "content": "ZIP archive containing the Q3 financial reports, project documentation, and source code snapshots for the client deliverables.",
+            "category": "archive"
+        },
+        {
+            "content": "Tarball archive of web application assets including HTML, CSS, JavaScript files, and server-side scripts for deployment.",
+            "category": "archive"
+        },
+        {
+            "content": "ZIP archive containing the Q1 financial reports, project documentation, and source code snapshots for the client deliverables.",
+            "category": "archive"
+        },
+        {
+            "content": "ZIP archive containing the Q4 financial reports, project documentation, and source code snapshots for the client deliverables.",
+            "category": "archive"
+        },
+        {
+            "content": "ZIP archive containing the Q2 financial reports, project documentation, and source code snapshots for the client deliverables.",
+            "category": "archive"
+        },
+                {
+                    "content": "Q1 2024 Financial Dashboard\nRevenue: $1.2M\nExpenses: $800K\nProfit: $400K\nKey Metrics:\n- Sales Growth: +15%\n- Customer Acquisition: 500\n- Churn Rate: 2.5%",
+                    "category": "spreadsheet"
+                },
+                {
+                    "content": "Monthly Sales Report\nProduct A: $50K\nProduct B: $75K\nProduct C: $100K\nTotal: $225K\nTarget: $200K\nAchievement: 112.5%",
+                    "category": "spreadsheet"
+                },
+                {
+                    "content": "Inventory Management System\nCurrent Stock: 1000 units\nReorder Point: 200 units\nLead Time: 14 days\nSafety Stock: 100 units\nMonthly Demand: 500 units",
+                    "category": "spreadsheet"
+                },
+                {
+                    "content": "Project Timeline Gantt Chart\nPhase 1: Jan 1 - Feb 15\nPhase 2: Feb 16 - Mar 31\nPhase 3: Apr 1 - May 15\nDependencies:\n- Task A \u2192 Task B\n- Task B \u2192 Task C",
+                    "category": "spreadsheet"
+                },
+                {
+                    "content": "Annual Budget Planning\nDepartment Budgets:\n- R&D: $500K\n- Marketing: $300K\n- Operations: $400K\n- HR: $200K\nTotal: $1.4M",
+                    "category": "spreadsheet"
+                },
+                {
+                    "content": "Sales Pipeline Tracker\nLeads: 1000\nQualified: 500\nProposals: 200\nNegotiations: 100\nClosed: 50\nConversion Rate: 5%",
+                    "category": "spreadsheet"
+                },
+                {
+                    "content": "Executive Summary\nThis document outlines the strategic initiatives for Q3 2024, focusing on market expansion and product innovation.",
+                    "category": "document"
+                },
+                {
+                    "content": "Technical Documentation\nSystem Architecture Overview:\n1. Frontend: React.js\n2. Backend: Node.js\n3. Database: PostgreSQL\n4. Cache: Redis\nDeployment: AWS ECS",
+                    "category": "document"
+                },
+                {
+                    "content": "Legal Contract\nAGREEMENT\nThis contract is made between Party A and Party B on [Date].\n1. Scope of Work\n2. Payment Terms\n3. Delivery Schedule\n4. Confidentiality Clause",
+                    "category": "document"
+                },
+                {
+                    "content": "Research Paper\nAbstract: This study examines the impact of AI on healthcare delivery.\nMethodology: Mixed-methods approach\nResults: 85% improvement in diagnosis accuracy\nConclusion: AI shows promising results",
+                    "category": "document"
+                },
+                {
+                    "content": "Policy Document\nInformation Security Policy\n1. Password Requirements\n2. Data Classification\n3. Access Control\n4. Incident Response\n5. Compliance Requirements",
+                    "category": "document"
+                },
+                {
+                    "content": "Project Charter\nProject Name: Digital Transformation\nObjectives:\n1. Improve operational efficiency\n2. Enhance customer experience\n3. Reduce costs by 20%\nTimeline: 12 months",
+                    "category": "document"
+                },
+                {
+                    "content": "Employee Handbook\nWelcome to the company!\n- Code of Conduct\n- Leave Policy\n- Benefits\n- Workplace Safety\n- IT Usage Guidelines",
+                    "category": "document"
+                },
+                {
+                    "content": "Meeting Minutes\nDate: 2024-05-01\nAttendees: John, Sarah, Priya\nAgenda: Project update, Budget review, Next steps\nAction Items: John to send revised budget.",
+                    "category": "document"
+                },
+                {
+                    "content": "White Paper\nTitle: Blockchain in Supply Chain\nSummary: Explores how distributed ledgers improve transparency and traceability in logistics.",
+                    "category": "document"
+                },
+                {
+                    "content": "Case Study\nClient: Acme Corp\nChallenge: Outdated IT infrastructure\nSolution: Cloud migration\nResults: 40% cost reduction",
+                    "category": "document"
+                },
+                {
+                    "content": "Press Release\nFOR IMMEDIATE RELEASE\nAcme Corp launches new AI-powered analytics platform to revolutionize retail insights.",
+                    "category": "document"
+                },
+                {
+                    "content": "User Guide\nHow to use the SecureVault DLP System\n1. Login\n2. Upload files\n3. Review classification\n4. Download reports",
+                    "category": "document"
+                },
+                {
+                    "content": "Business Proposal\nProposal for partnership between Acme Corp and Beta Inc.\nObjectives: Joint product development, market expansion, shared R&D.",
+                    "category": "document"
+                },
+                {
+                    "content": "Annual Report\n2023 Financial Overview\nRevenue: $10M\nNet Profit: $2M\nKey Achievements: Market expansion, new product launches.",
+                    "category": "document"
+                },
+                {
+                    "content": "Slide 1: Company Overview\n- Founded: 2010\n- Employees: 500+\n- Global Presence: 20 countries\n- Revenue: $100M+\n\nSlide 2: Market Opportunity\n- TAM: $10B\n- Current Market Share: 5%\n- Growth Rate: 25% YoY",
+                    "category": "presentation"
+                },
+                {
+                    "content": "Product Launch Deck\nSlide 1: Product Vision\n- Problem Statement\n- Solution Overview\n- Key Features\n\nSlide 2: Go-to-Market\n- Target Audience\n- Marketing Strategy\n- Sales Channels",
+                    "category": "presentation"
+                },
+                {
+                    "content": "Quarterly Business Review\nSlide 1: Executive Summary\n- Revenue: $25M\n- Growth: +30%\n- Key Achievements\n\nSlide 2: Strategic Initiatives\n- Market Expansion\n- Product Development\n- Team Growth",
+                    "category": "presentation"
+                },
+                {
+                    "content": "Investor Pitch\nSlide 1: Problem & Solution\n- Market Pain Points\n- Our Innovation\n- Competitive Advantage\n\nSlide 2: Business Model\n- Revenue Streams\n- Cost Structure\n- Unit Economics",
+                    "category": "presentation"
+                },
+                {
+                    "content": "Training Workshop\nSlide 1: Workshop Overview\n- Learning Objectives\n- Agenda\n- Expected Outcomes\n\nSlide 2: Key Concepts\n- Core Principles\n- Best Practices\n- Case Studies",
+                    "category": "presentation"
+                },
+                {
+                    "content": "Sales Kickoff Presentation\nSlide 1: Welcome\n- Team Introductions\n- Agenda\n\nSlide 2: Sales Targets\n- Q1: $500K\n- Q2: $600K\n- Q3: $700K\n- Q4: $800K",
+                    "category": "presentation"
+                },
+                {
+                    "content": "All-Hands Meeting\nSlide 1: Company Updates\n- New hires\n- Office expansion\n- Product roadmap\n\nSlide 2: Q&A\n- Open floor for questions",
+                    "category": "presentation"
+                },
+                {
+                    "content": "Customer Success Story\nSlide 1: Client Background\n- Industry: Retail\n- Challenge: Inventory management\n\nSlide 2: Solution & Results\n- Automated tracking\n- 30% reduction in stockouts",
+                    "category": "presentation"
+                },
+                {
+                    "content": "Conference Talk\nSlide 1: Topic Overview\n- AI in Healthcare\n- Key Trends\n\nSlide 2: Case Studies\n- Hospital A\n- Clinic B",
+                    "category": "presentation"
+                },
+                {
+                    "content": "Product Demo\nSlide 1: Features\n- Real-time analytics\n- Custom dashboards\n\nSlide 2: Live Walkthrough\n- User onboarding\n- Data import",
+                    "category": "presentation"
+                },
+                {
+                    "content": "Marketing Strategy Deck\nSlide 1: Market Segmentation\n- Demographics\n- Psychographics\n\nSlide 2: Campaign Plan\n- Channels\n- Budget",
+                    "category": "presentation"
+                },
+                {
+                    "content": "Board Meeting Presentation\nSlide 1: Financial Overview\n- Revenue\n- Expenses\n- Profit\n\nSlide 2: Strategic Initiatives\n- M&A\n- New markets",
+                    "category": "presentation"
+                },
+                {
+                    "content": "Backup archive of production database with user data, transaction logs, and system configurations.",
+                    "category": "archive"
+                },
+                {
+                    "content": "Compressed folder containing marketing campaign assets: images, videos, and design files.",
+                    "category": "archive"
+                },
+                {
+                    "content": "Encrypted backup of sensitive customer information and financial records.",
+                    "category": "archive"
+                },
+                {
+                    "content": "ZIP archive of quarterly reports, board meeting minutes, and legal documents.",
+                    "category": "archive"
+                },
+                {
+                    "content": "TAR.GZ archive: Source code, build scripts, and deployment instructions for v2.1 release.",
+                    "category": "archive"
+                },
+                {
+                    "content": "7z archive: High-resolution product images, branding guidelines, and logo files.",
+                    "category": "archive"
+                },
+                {
+                    "content": "RAR archive: Historical sales data, customer lists, and pricing sheets.",
+                    "category": "archive"
+                },
+                {
+                    "content": "Encrypted ZIP: HR records, payroll data, and tax documents.",
+                    "category": "archive"
+                },
+                {
+                    "content": "Archive of email correspondence: 2019-2023, including attachments and calendar invites.",
+                    "category": "archive"
+                },
+                {
+                    "content": "Backup archive: Application logs, error reports, and crash dumps for diagnostics.",
+                    "category": "archive"
+                },
+                {
+                    "content": "Compressed backup: Website assets, HTML templates, CSS styles, and JavaScript files.",
+                    "category": "archive"
+                },
+                {
+                    "content": "Archive: Marketing videos, product demo recordings, and training webinars.",
+                    "category": "archive"
+                },
+                {
+                    "content": "Encrypted archive: System logs, error reports, and performance metrics.",
+                    "category": "archive"
+                },
+                {
+                    "content": "def process_data(data):\n    try:\n        result = transform_data(data)\n        return result\nexcept Exception as e:\n        logger.error(f'Error processing data: {e}')\n        raise",
+                    "category": "code"
+                },
+                {
+                    "content": "class DataProcessor:\n    def __init__(self, config):\n        self.config = config\n        self.initialize_connection()\n\n    def process_batch(self, items):\n        return [self.transform(item) for item in items]",
+                    "category": "code"
+                },
+                {
+                    "content": "async def fetch_data(url):\n    async with aiohttp.ClientSession() as session:\n        async with session.get(url) as response:\n            return await response.json()",
+                    "category": "code"
+                },
+                {
+                    "content": "CREATE TABLE analytics (\n    id SERIAL PRIMARY KEY,\n    event_type VARCHAR(50),\n    timestamp TIMESTAMP,\n    user_id UUID,\n    metadata JSONB\n);",
+                    "category": "database"
+                },
+                {
+                    "content": "ALTER TABLE users\nADD COLUMN last_login TIMESTAMP,\nADD COLUMN login_count INTEGER DEFAULT 0;",
+                    "category": "database"
+                },
+                {
+                    "content": "WITH monthly_stats AS (\n    SELECT\n        date_trunc('month', created_at) as month,\n        COUNT(*) as total_orders,\n        SUM(amount) as total_revenue\n    FROM orders\n    GROUP BY month\n)",
+                    "category": "database"
+                },
+                {
+                    "content": "E-commerce Order Summary\nOrders: 3,200\nReturned: 180\nCancelled: 75\nConversion Rate: 2.8%\nTop Product: Wireless Earbuds",
+                    "category": "spreadsheet"
+                },
+                {
+                    "content": "Healthcare Clinic Report\nTotal Patients: 1,200\nAppointments Missed: 45\nAvg. Wait Time: 18 mins\nSatisfaction Score: 4.6/5",
+                    "category": "spreadsheet"
+                },
+                {
+                    "content": "Quarterly Payroll Breakdown\nQ1: $350,000\nQ2: $375,000\nQ3: $390,000\nQ4: $410,000\nAnnual Growth: 17%",
+                    "category": "spreadsheet"
+                },
+                {
+                    "content": "Project Resource Allocation\nDesign: 25%\nDevelopment: 45%\nTesting: 20%\nManagement: 10%",
+                    "category": "spreadsheet"
+                },
+                {
+                    "content": "University Budget 2025\nResearch Grants: $2.5M\nSalaries: $5M\nInfrastructure: $1.2M\nTotal: $8.7M",
+                    "category": "spreadsheet"
+                },
+                {
+                    "content": "Retail Stock Analysis\nCategory: Apparel\nTotal SKUs: 800\nLow Stock: 50\nOut of Stock: 12\nReorder Rate: 6.5%",
+                    "category": "spreadsheet"
+                },
+                {
+                    "content": "Marketing Spend by Channel\nSocial Media: $15,000\nEmail: $10,000\nSEO: $5,000\nAffiliates: $4,000",
+                    "category": "spreadsheet"
+                },
+                {
+                    "content": "Sales Comparison\nRegion A: $150K\nRegion B: $130K\nRegion C: $145K\nYoY Growth: 11%",
+                    "category": "spreadsheet"
+                },
+                {
+                    "content": "IT Department Dashboard\nOpen Tickets: 78\nResolved: 120\nAvg Resolution Time: 2.5 days\nEscalations: 6",
+                    "category": "spreadsheet"
+                },
+                {
+                    "content": "Customer Satisfaction Metrics\nSurveyed: 1,500\nNPS: 67\nDetractors: 120\nPromoters: 890",
+                    "category": "spreadsheet"
+                },
+                {
+                    "content": "def calculate_net_profit(revenue, expenses):\n    \"\"\"Return the net profit from revenue and expenses.\"\"\"\n    return revenue - expenses",
+                    "category": "code"
+                },
+                {
+                    "content": "async def fetch_patient_data(patient_id):\n    url = f\"/api/patients/{patient_id}\"\n    async with aiohttp.ClientSession() as session:\n        async with session.get(url) as response:\n            return await response.json()",
+                    "category": "code"
+                },
+                {
+                    "content": "class InventoryTracker:\n    def __init__(self):\n        self.stock = {}\n\n    def add_item(self, item, qty):\n        self.stock[item] = self.stock.get(item, 0) + qty",
+                    "category": "code"
+                },
+                {
+                    "content": "function calculateROI(gain, cost) {\n    return ((gain - cost) / cost) * 100;\n}",
+                    "category": "code"
+                },
+                {
+                    "content": "const dbConnect = async () => {\n    try {\n        await mongoose.connect(process.env.DB_URI);\n    } catch (err) {\n        console.error(\"DB Connection Error\", err);\n    }\n};",
+                    "category": "code"
+                },
+                {
+                    "content": "def generate_report(data):\n    \"\"\"Create a CSV report from analytics data.\"\"\"\n    with open('report.csv', 'w') as f:\n        writer = csv.writer(f)\n        writer.writerows(data)",
+                    "category": "code"
+                },
+                {
+                    "content": "class AuthService:\n    def login(self, username, password):\n        return username == \"admin\" and password == \"1234\"",
+                    "category": "code"
+                },
+                {
+                    "content": "from datetime import datetime\nprint(f\"Today's date is: {datetime.now().date()}\")",
+                    "category": "code"
+                },
+                {
+                    "content": "if __name__ == '__main__':\n    print(\"Starting the application...\")",
+                    "category": "code"
+                },
+                {
+                    "content": "const sum = (a, b) => a + b;\nconsole.log(sum(5, 3));",
+                    "category": "code"
+                },
+                {
+                    "content": "CREATE TABLE patients (\n    patient_id INT PRIMARY KEY,\n    name VARCHAR(100),\n    dob DATE,\n    blood_type CHAR(2)\n);",
+                    "category": "database"
+                },
+                {
+                    "content": "SELECT region, COUNT(*) AS total_sales\nFROM orders\nGROUP BY region\nORDER BY total_sales DESC;",
+                    "category": "database"
+                },
+                {
+                    "content": "ALTER TABLE employees ADD COLUMN position VARCHAR(50);",
+                    "category": "database"
+                },
+                {
+                    "content": "CREATE INDEX idx_product_name ON products(name);",
+                    "category": "database"
+                },
+                {
+                    "content": "DELETE FROM sessions WHERE created_at < NOW() - INTERVAL '30 days';",
+                    "category": "database"
+                },
+                {
+                    "content": "UPDATE inventory SET quantity = quantity - 1 WHERE product_id = 123;",
+                    "category": "database"
+                },
+                {
+                    "content": "CREATE TABLE appointments (\n    id SERIAL PRIMARY KEY,\n    patient_id INT,\n    time TIMESTAMP,\n    FOREIGN KEY (patient_id) REFERENCES patients(patient_id)\n);",
+                    "category": "database"
+                },
+                {
+                    "content": "INSERT INTO logs (event, created_at) VALUES ('login_attempt', CURRENT_TIMESTAMP);",
+                    "category": "database"
+                },
+                {
+                    "content": "SELECT department, AVG(salary) FROM employees GROUP BY department;",
+                    "category": "database"
+                },
+                {
+                    "content": "DROP TABLE temp_user_sessions;",
+                    "category": "database"
+                },
+                {
+                    "content": "Slide 1: Patient Safety Protocols\n- Hand hygiene\n- Medication checks\n- Emergency drills\n\nSlide 2: Outcome Metrics\n- Incident Rate: 0.4%\n- Compliance: 98%",
+                    "category": "presentation"
+                },
+                {
+                    "content": "Slide 1: Cybersecurity Overview\n- Threat Landscape\n- Risk Assessment\n\nSlide 2: Key Measures\n- MFA\n- SIEM Tools\n- Staff Training",
+                    "category": "presentation"
+                },
+                {
+                    "content": "Slide 1: Sales Performance by Region\n- North: +12%\n- South: +7%\n- West: -3%\n\nSlide 2: Next Steps\n- Focus on West\n- Launch Incentive Plan",
+                    "category": "presentation"
+                },
+                {
+                    "content": "Slide 1: E-commerce Trends 2025\n- Mobile-first shopping\n- AI-powered recommendations\n\nSlide 2: Predictions\n- 20% rise in cart size\n- Lower bounce rates",
+                    "category": "presentation"
+                },
+                {
+                    "content": "Slide 1: HR Onboarding Program\n- Company Culture\n- Code of Conduct\n\nSlide 2: Resources\n- Benefits Portal\n- Training Modules",
+                    "category": "presentation"
+                },
+                {
+                    "content": "Slide 1: Product Development Timeline\n- MVP: May 2024\n- Beta: Sep 2024\n- Launch: Jan 2025\n\nSlide 2: Risks & Mitigation\n- Staffing\n- Budget",
+                    "category": "presentation"
+                },
+                {
+                    "content": "Slide 1: Revenue Breakdown Q1\n- SaaS: $500K\n- Services: $300K\n- Training: $200K\n\nSlide 2: Forecast\n- Q2 Target: $1.2M",
+                    "category": "presentation"
+                },
+                {
+                    "content": "Slide 1: Healthcare IT Implementation\n- EMR Rollout\n- Staff Training\n\nSlide 2: KPIs\n- Adoption Rate: 85%\n- Downtime: <1%",
+                    "category": "presentation"
+                },
+                {
+                    "content": "Slide 1: Logistics Optimization Plan\n- Route Mapping\n- Warehouse Relocation\n\nSlide 2: Cost Savings\n- Fuel: -10%\n- Time: -15%",
+                    "category": "presentation"
+                },
+                {
+                    "content": "Slide 1: Client Case Study\n- Company: FinTechX\n- Challenge: Low Engagement\n\nSlide 2: Our Solution\n- Gamification\n- Email Retargeting\n- Result: +34% MAU",
+                    "category": "presentation"
+                },
+                {
+                    "content": "def calculate_roi(gain, cost):\n    \"\"\"Calculate Return on Investment.\"\"\"\n    return ((gain - cost) / cost) * 100",
+                    "category": "code"
+                },
+                {
+                    "content": "async def fetch_user_data(user_id):\n    url = f\"/api/users/{user_id}\"\n    async with aiohttp.ClientSession() as session:\n        async with session.get(url) as response:\n            return await response.json()",
+                    "category": "code"
+                },
+                {
+                    "content": "class UserManager:\n    def __init__(self):\n        self.users = {}\n\n    def add_user(self, user_id, name):\n        self.users[user_id] = name",
+                    "category": "code"
+                },
+                {
+                    "content": "function validateEmail(email) {\n    const re = /^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/;\n    return re.test(email);\n}",
+                    "category": "code"
+                },
+                {
+                    "content": "const connectDB = async () => {\n    try {\n        await mongoose.connect(process.env.MONGODB_URI);\n    } catch (err) {\n        console.error(\"Database Connection Error\", err);\n    }\n};",
+                    "category": "code"
+                },
+                {
+                    "content": "def generate_invoice(data):\n    \"\"\"Create a PDF invoice from order data.\"\"\"\n    with open('invoice.pdf', 'w') as f:\n        f.write(data)",
+                    "category": "code"
+                },
+                {
+                    "content": "class PaymentGateway:\n    def process_payment(self, amount, card):\n        return amount > 0 and card.is_valid()",
+                    "category": "code"
+                },
+                {
+                    "content": "from datetime import datetime\nprint(f\"Current time: {datetime.now().time()}\")",
+                    "category": "code"
+                },
+                {
+                    "content": "if __name__ == '__main__':\n    print(\"Application started.\")",
+                    "category": "code"
+                },
+                {
+                    "content": "const multiply = (a, b) => a * b;\nconsole.log(multiply(4, 2));",
+                    "category": "code"
+                },
+                {
+                    "content": "CREATE TABLE orders (\n    order_id INT PRIMARY KEY,\n    customer_id INT,\n    order_date DATE,\n    total_amount DECIMAL(10,2)\n);",
+                    "category": "database"
+                },
+                {
+                    "content": "SELECT product_name, SUM(quantity) AS total_sold\nFROM sales\nGROUP BY product_name\nORDER BY total_sold DESC;",
+                    "category": "database"
+                },
+                {
+                    "content": "ALTER TABLE customers ADD COLUMN email VARCHAR(100);",
+                    "category": "database"
+                },
+                {
+                    "content": "CREATE INDEX idx_order_date ON orders(order_date);",
+                    "category": "database"
+                },
+                {
+                    "content": "DELETE FROM logs WHERE created_at < NOW() - INTERVAL '90 days';",
+                    "category": "database"
+                },
+                {
+                    "content": "UPDATE products SET price = price * 1.1 WHERE category = 'Electronics';",
+                    "category": "database"
+                },
+                {
+                    "content": "CREATE TABLE transactions (\n    id SERIAL PRIMARY KEY,\n    account_id INT,\n    amount DECIMAL(10,2),\n    FOREIGN KEY (account_id) REFERENCES accounts(account_id)\n);",
+                    "category": "database"
+                },
+                {
+                    "content": "INSERT INTO audit_logs (action, timestamp) VALUES ('user_login', CURRENT_TIMESTAMP);",
+                    "category": "database"
+                },
+                {
+                    "content": "SELECT category, AVG(price) FROM products GROUP BY category;",
+                    "category": "database"
+                },
+                {
+                    "content": "DROP TABLE temp_orders;",
+                    "category": "database"
+                },
+                {"content": "Slide 1: Annual Marketing Plan\n- Campaign Calendar\n- Budget Allocation\n\nSlide 2: KPIs\n- Lead Generation\n- Conversion Rate\n- ROI Goals", "category": "presentation"},
+                {"content": "Slide 1: IT Security Roadmap\n- Zero Trust Architecture\n- Cloud Migration\n\nSlide 2: Milestones\n- Q1: Audit\n- Q2: Implementation\n- Q3: Review", "category": "presentation"},
+                {"content": "Slide 1: Employee Engagement Survey Results\n- Participation Rate: 92%\n- Top Strengths\n- Areas for Improvement\n\nSlide 2: Action Plan\n- New Initiatives\n- Timeline", "category": "presentation"},
+                {"content": "Slide 1: Product Launch Checklist\n- QA Complete\n- Marketing Ready\n- Sales Training\n\nSlide 2: Launch Day\n- Go/No-Go Decision\n- Support Team On Call", "category": "presentation"},
+                {"content": "Slide 1: Financial Overview\n- Revenue Streams\n- Expense Breakdown\n\nSlide 2: Forecast\n- Next Quarter Projections\n- Risk Factors", "category": "presentation"},
+                {"content": "Slide 1: Sustainability Initiatives\n- Carbon Footprint\n- Recycling Programs\n\nSlide 2: Results\n- Emissions Reduced\n- Cost Savings", "category": "presentation"},
+                {"content": "Slide 1: Customer Success Stories\n- Case Study 1\n- Case Study 2\n\nSlide 2: Key Metrics\n- Retention Rate\n- NPS Score", "category": "presentation"},
+                {"content": "Slide 1: HR Policy Updates\n- Remote Work\n- Parental Leave\n\nSlide 2: Implementation Timeline\n- Communication Plan\n- Feedback Mechanism", "category": "presentation"},
+                {"content": "Slide 1: Q4 Sales Review\n- Regional Performance\n- Top Products\n\nSlide 2: Next Steps\n- New Targets\n- Incentive Programs", "category": "presentation"},
+                {"content": "Slide 1: Project Retrospective\n- What Went Well\n- Challenges\n\nSlide 2: Lessons Learned\n- Process Improvements\n- Team Feedback", "category": "presentation"},
+                {"content": "2024 Budget Tracker\nDepartment: Marketing\nQ1: $50,000\nQ2: $60,000\nQ3: $55,000\nQ4: $65,000\nTotal: $230,000", "category": "spreadsheet"},
+                {"content": "Employee Attendance Sheet\nJan: 98%\nFeb: 97%\nMar: 99%\nApr: 96%\nMay: 97%\nAvg: 97.4%", "category": "spreadsheet"},
+                {"content": "Sales Pipeline Spreadsheet\nLeads: 120\nOpportunities: 45\nClosed Deals: 18\nConversion Rate: 15%", "category": "spreadsheet"},
+                {"content": "Inventory Valuation Sheet\nSKU: 1001\nStock: 500\nUnit Cost: $12.50\nTotal Value: $6,250", "category": "spreadsheet"},
+                {"content": "Expense Report Spreadsheet\nTravel: $2,300\nMeals: $1,200\nSupplies: $800\nTotal: $4,300", "category": "spreadsheet"},
+                {"content": "Customer Feedback Analysis\nPositive: 78%\nNeutral: 15%\nNegative: 7%\nSample Size: 1,200", "category": "spreadsheet"},
+                {"content": "Project Timeline Sheet\nPhase 1: Jan-Mar\nPhase 2: Apr-Jun\nPhase 3: Jul-Sep\nPhase 4: Oct-Dec", "category": "spreadsheet"},
+                {"content": "Quarterly Bonus Calculation\nEmployee: John Doe\nBase: $5,000\nBonus: $1,250\nTotal: $6,250", "category": "spreadsheet"},
+                {"content": "Website Analytics Spreadsheet\nPage Views: 45,000\nUnique Visitors: 12,000\nBounce Rate: 38%\nAvg. Session: 2m 15s", "category": "spreadsheet"},
+                {"content": "Procurement Tracker\nPOs Issued: 32\nReceived: 28\nPending: 4\nAvg. Lead Time: 12 days", "category": "spreadsheet"}
+            ]
+        }

@@ -1,0 +1,151 @@
+{
+  "timestamp": "2025-11-03T12:57:14.056725",
+  "summary": {
+    "total_tests": 33,
+    "passed": 32,
+    "failed": 1,
+    "success_rate": 96.96969696969697
+  },
+  "alerts_generated": 12,
+  "classifications": [
+    {
+      "file": "employee_ssn.txt",
+      "patterns": [
+        "ssn"
+      ],
+      "matches": {
+        "ssn": 1
+      }
+    },
+    {
+      "file": "tax_records.txt",
+      "patterns": [
+        "ssn"
+      ],
+      "matches": {
+        "ssn": 1
+      }
+    },
+    {
+      "file": "personal_info.txt",
+      "patterns": [
+        "email",
+        "ssn",
+        "upi_medium"
+      ],
+      "matches": {
+        "email": 1,
+        "ssn": 1,
+        "upi_medium": 1
+      }
+    },
+    {
+      "file": "payment.txt",
+      "patterns": [
+        "credit_card",
+        "aadhaar_medium"
+      ],
+      "matches": {
+        "credit_card": 1,
+        "aadhaar_medium": 1
+      }
+    },
+    {
+      "file": "billing.txt",
+      "patterns": [
+        "credit_card",
+        "aadhaar_medium"
+      ],
+      "matches": {
+        "credit_card": 1,
+        "aadhaar_medium": 1
+      }
+    },
+    {
+      "file": "config.txt",
+      "patterns": [
+        "password_pattern"
+      ],
+      "matches": {
+        "password_pattern": 1
+      }
+    },
+    {
+      "file": "credentials.txt",
+      "patterns": [
+        "password_pattern"
+      ],
+      "matches": {
+        "password_pattern": 1
+      }
+    },
+    {
+      "file": "env_vars.txt",
+      "patterns": [
+        "password_pattern"
+      ],
+      "matches": {
+        "password_pattern": 2
+      }
+    },
+    {
+      "modification": "Add SSN",
+      "patterns": [
+        "ssn"
+      ],
+      "matches": {
+        "ssn": 1
+      }
+    },
+    {
+      "modification": "Add Card",
+      "patterns": [
+        "ssn",
+        "credit_card",
+        "aadhaar_medium"
+      ],
+      "matches": {
+        "ssn": 1,
+        "credit_card": 1,
+        "aadhaar_medium": 1
+      }
+    },
+    {
+      "modification": "Add Password",
+      "patterns": [
+        "ssn",
+        "credit_card",
+        "aadhaar_medium",
+        "password_pattern"
+      ],
+      "matches": {
+        "ssn": 1,
+        "credit_card": 1,
+        "aadhaar_medium": 1,
+        "password_pattern": 1
+      }
+    },
+    {
+      "file": "mixed_content.txt",
+      "patterns": [
+        "email",
+        "ssn",
+        "phone_us",
+        "credit_card",
+        "upi_medium",
+        "aadhaar_medium"
+      ],
+      "matches": {
+        "email": 1,
+        "ssn": 1,
+        "phone_us": 1,
+        "credit_card": 1,
+        "upi_medium": 1,
+        "aadhaar_medium": 1
+      }
+    }
+  ],
+  "errors": [
+    "Card in transactions.txt: Not detected. Found: []"
+  ]
+}

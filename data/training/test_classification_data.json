@@ -1,0 +1,124 @@
+{
+    "test_data": [
+        {
+            "content": "Research paper on quantum computing applications in cryptography and security protocols.",
+            "category": "document"
+        },
+        {
+            "content": "Medical research report analyzing clinical trial results for new drug efficacy and side effects.",
+            "category": "document"
+        },
+        {
+            "content": "Environmental impact assessment detailing carbon emissions, waste management, and sustainability metrics.",
+            "category": "document"
+        },
+        {
+            "content": "Quarterly financial report with revenue projections, expense analysis, and market trends for Q3 2024.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "Customer satisfaction survey results with NPS scores, feedback analysis, and improvement recommendations.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "Supply chain optimization model tracking inventory levels, delivery times, and supplier performance metrics.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "Product roadmap presentation outlining feature development timeline, market positioning, and growth strategy.",
+            "category": "presentation"
+        },
+        {
+            "content": "Investor pitch deck showcasing company vision, market opportunity, and financial projections.",
+            "category": "presentation"
+        },
+        {
+            "content": "Technical architecture overview with system components, integration points, and scalability considerations.",
+            "category": "presentation"
+        },
+        {
+            "content": "def process_data(data):\n    try:\n        result = transform_data(data)\n        return result\nexcept Exception as e:\n        logger.error(f'Error processing data: {e}')\n        raise",
+            "category": "code"
+        },
+        {
+            "content": "class DataProcessor:\n    def __init__(self, config):\n        self.config = config\n        self.initialize_connection()\n\n    def process_batch(self, items):\n        return [self.transform(item) for item in items]",
+            "category": "code"
+        },
+        {
+            "content": "async def fetch_data(url):\n    async with aiohttp.ClientSession() as session:\n        async with session.get(url) as response:\n            return await response.json()",
+            "category": "code"
+        },
+        {
+            "content": "CREATE TABLE analytics (\n    id SERIAL PRIMARY KEY,\n    event_type VARCHAR(50),\n    timestamp TIMESTAMP,\n    user_id UUID,\n    metadata JSONB\n);\n\nCREATE INDEX idx_analytics_timestamp ON analytics(timestamp);",
+            "category": "database"
+        },
+        {
+            "content": "ALTER TABLE users\nADD COLUMN last_login TIMESTAMP,\nADD COLUMN login_count INTEGER DEFAULT 0;\n\nCREATE INDEX idx_users_last_login ON users(last_login);",
+            "category": "database"
+        },
+        {
+            "content": "WITH monthly_stats AS (\n    SELECT\n        date_trunc('month', created_at) as month,\n        COUNT(*) as total_orders,\n        SUM(amount) as total_revenue\n    FROM orders\n    GROUP BY month\n)\nSELECT * FROM monthly_stats ORDER BY month DESC;",
+            "category": "database"
+        },
+        {
+            "content": "Backup archive of production database with user data, transaction logs, and system configurations.",
+            "category": "archive"
+        },
+        {
+            "content": "Compressed folder containing marketing campaign assets: images, videos, and design files.",
+            "category": "archive"
+        },
+        {
+            "content": "Encrypted backup of sensitive customer information and financial records.",
+            "category": "archive"
+        },
+        {
+            "content": "API documentation detailing endpoints, authentication methods, and request/response formats.",
+            "category": "document"
+        },
+        {
+            "content": "Project management dashboard tracking tasks, milestones, and team member assignments.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "Training materials for new employee onboarding and professional development.",
+            "category": "presentation"
+        },
+        {
+            "content": "def validate_input(data):\n    schema = {\n        'name': str,\n        'age': int,\n        'email': str\n    }\n    return all(isinstance(data.get(k), v) for k, v in schema.items())",
+            "category": "code"
+        },
+        {
+            "content": "SELECT\n    u.username,\n    COUNT(o.id) as order_count,\n    SUM(o.amount) as total_spent\nFROM users u\nLEFT JOIN orders o ON u.id = o.user_id\nGROUP BY u.id\nHAVING COUNT(o.id) > 5;",
+            "category": "database"
+        },
+        {
+            "content": "Compressed backup of website assets including HTML templates, CSS styles, and JavaScript files.",
+            "category": "archive"
+        },
+        {
+            "content": "Research proposal outlining methodology, timeline, and resource requirements.",
+            "category": "document"
+        },
+        {
+            "content": "Sales performance dashboard with regional metrics, product analysis, and trend visualization.",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "Technical workshop presentation on cloud architecture and microservices implementation.",
+            "category": "presentation"
+        },
+        {
+            "content": "class CacheManager:\n    def __init__(self, ttl=3600):\n        self.cache = {}\n        self.ttl = ttl\n\n    def get(self, key):\n        if key in self.cache:\n            value, timestamp = self.cache[key]\n            if time.time() - timestamp < self.ttl:\n                return value\n        return None",
+            "category": "code"
+        },
+        {
+            "content": "CREATE TABLE audit_logs (\n    id BIGSERIAL PRIMARY KEY,\n    action VARCHAR(50),\n    user_id UUID,\n    timestamp TIMESTAMP,\n    details JSONB\n);\n\nCREATE INDEX idx_audit_logs_timestamp ON audit_logs(timestamp);",
+            "category": "database"
+        },
+        {
+            "content": "Encrypted archive of system logs, error reports, and performance metrics.",
+            "category": "archive"
+        }
+    ]
+} 

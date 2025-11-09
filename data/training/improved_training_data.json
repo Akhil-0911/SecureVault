@@ -1,0 +1,368 @@
+{
+    "training_data": [
+        {
+            "content": "Q1 2024 Financial Dashboard\nRevenue: $1.2M\nExpenses: $800K\nProfit: $400K\nKey Metrics:\n- Sales Growth: +15%\n- Customer Acquisition: 500\n- Churn Rate: 2.5%",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "Monthly Sales Report\nProduct A: $50K\nProduct B: $75K\nProduct C: $100K\nTotal: $225K\nTarget: $200K\nAchievement: 112.5%",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "Inventory Management System\nCurrent Stock: 1000 units\nReorder Point: 200 units\nLead Time: 14 days\nSafety Stock: 100 units\nMonthly Demand: 500 units",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "Project Timeline Gantt Chart\nPhase 1: Jan 1 - Feb 15\nPhase 2: Feb 16 - Mar 31\nPhase 3: Apr 1 - May 15\nDependencies:\n- Task A \u2192 Task B\n- Task B \u2192 Task C",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "Annual Budget Planning\nDepartment Budgets:\n- R&D: $500K\n- Marketing: $300K\n- Operations: $400K\n- HR: $200K\nTotal: $1.4M",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "Sales Pipeline Tracker\nLeads: 1000\nQualified: 500\nProposals: 200\nNegotiations: 100\nClosed: 50\nConversion Rate: 5%",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "Executive Summary\nThis document outlines the strategic initiatives for Q3 2024, focusing on market expansion and product innovation.",
+            "category": "document"
+        },
+        {
+            "content": "Technical Documentation\nSystem Architecture Overview:\n1. Frontend: React.js\n2. Backend: Node.js\n3. Database: PostgreSQL\n4. Cache: Redis\nDeployment: AWS ECS",
+            "category": "document"
+        },
+        {
+            "content": "Legal Contract\nAGREEMENT\nThis contract is made between Party A and Party B on [Date].\n1. Scope of Work\n2. Payment Terms\n3. Delivery Schedule\n4. Confidentiality Clause",
+            "category": "document"
+        },
+        {
+            "content": "Research Paper\nAbstract: This study examines the impact of AI on healthcare delivery.\nMethodology: Mixed-methods approach\nResults: 85% improvement in diagnosis accuracy\nConclusion: AI shows promising results",
+            "category": "document"
+        },
+        {
+            "content": "Policy Document\nInformation Security Policy\n1. Password Requirements\n2. Data Classification\n3. Access Control\n4. Incident Response\n5. Compliance Requirements",
+            "category": "document"
+        },
+        {
+            "content": "Project Charter\nProject Name: Digital Transformation\nObjectives:\n1. Improve operational efficiency\n2. Enhance customer experience\n3. Reduce costs by 20%\nTimeline: 12 months",
+            "category": "document"
+        },
+        {
+            "content": "Employee Handbook\nWelcome to the company!\n- Code of Conduct\n- Leave Policy\n- Benefits\n- Workplace Safety\n- IT Usage Guidelines",
+            "category": "document"
+        },
+        {
+            "content": "Meeting Minutes\nDate: 2024-05-01\nAttendees: John, Sarah, Priya\nAgenda: Project update, Budget review, Next steps\nAction Items: John to send revised budget.",
+            "category": "document"
+        },
+        {
+            "content": "White Paper\nTitle: Blockchain in Supply Chain\nSummary: Explores how distributed ledgers improve transparency and traceability in logistics.",
+            "category": "document"
+        },
+        {
+            "content": "Case Study\nClient: Acme Corp\nChallenge: Outdated IT infrastructure\nSolution: Cloud migration\nResults: 40% cost reduction",
+            "category": "document"
+        },
+        {
+            "content": "Press Release\nFOR IMMEDIATE RELEASE\nAcme Corp launches new AI-powered analytics platform to revolutionize retail insights.",
+            "category": "document"
+        },
+        {
+            "content": "User Guide\nHow to use the SecureVault DLP System\n1. Login\n2. Upload files\n3. Review classification\n4. Download reports",
+            "category": "document"
+        },
+        {
+            "content": "Business Proposal\nProposal for partnership between Acme Corp and Beta Inc.\nObjectives: Joint product development, market expansion, shared R&D.",
+            "category": "document"
+        },
+        {
+            "content": "Annual Report\n2023 Financial Overview\nRevenue: $10M\nNet Profit: $2M\nKey Achievements: Market expansion, new product launches.",
+            "category": "document"
+        },
+        {
+            "content": "Slide 1: Company Overview\n- Founded: 2010\n- Employees: 500+\n- Global Presence: 20 countries\n- Revenue: $100M+\n\nSlide 2: Market Opportunity\n- TAM: $10B\n- Current Market Share: 5%\n- Growth Rate: 25% YoY",
+            "category": "presentation"
+        },
+        {
+            "content": "Product Launch Deck\nSlide 1: Product Vision\n- Problem Statement\n- Solution Overview\n- Key Features\n\nSlide 2: Go-to-Market\n- Target Audience\n- Marketing Strategy\n- Sales Channels",
+            "category": "presentation"
+        },
+        {
+            "content": "Quarterly Business Review\nSlide 1: Executive Summary\n- Revenue: $25M\n- Growth: +30%\n- Key Achievements\n\nSlide 2: Strategic Initiatives\n- Market Expansion\n- Product Development\n- Team Growth",
+            "category": "presentation"
+        },
+        {
+            "content": "Investor Pitch\nSlide 1: Problem & Solution\n- Market Pain Points\n- Our Innovation\n- Competitive Advantage\n\nSlide 2: Business Model\n- Revenue Streams\n- Cost Structure\n- Unit Economics",
+            "category": "presentation"
+        },
+        {
+            "content": "Training Workshop\nSlide 1: Workshop Overview\n- Learning Objectives\n- Agenda\n- Expected Outcomes\n\nSlide 2: Key Concepts\n- Core Principles\n- Best Practices\n- Case Studies",
+            "category": "presentation"
+        },
+        {
+            "content": "Sales Kickoff Presentation\nSlide 1: Welcome\n- Team Introductions\n- Agenda\n\nSlide 2: Sales Targets\n- Q1: $500K\n- Q2: $600K\n- Q3: $700K\n- Q4: $800K",
+            "category": "presentation"
+        },
+        {
+            "content": "All-Hands Meeting\nSlide 1: Company Updates\n- New hires\n- Office expansion\n- Product roadmap\n\nSlide 2: Q&A\n- Open floor for questions",
+            "category": "presentation"
+        },
+        {
+            "content": "Customer Success Story\nSlide 1: Client Background\n- Industry: Retail\n- Challenge: Inventory management\n\nSlide 2: Solution & Results\n- Automated tracking\n- 30% reduction in stockouts",
+            "category": "presentation"
+        },
+        {
+            "content": "Conference Talk\nSlide 1: Topic Overview\n- AI in Healthcare\n- Key Trends\n\nSlide 2: Case Studies\n- Hospital A\n- Clinic B",
+            "category": "presentation"
+        },
+        {
+            "content": "Product Demo\nSlide 1: Features\n- Real-time analytics\n- Custom dashboards\n\nSlide 2: Live Walkthrough\n- User onboarding\n- Data import",
+            "category": "presentation"
+        },
+        {
+            "content": "Marketing Strategy Deck\nSlide 1: Market Segmentation\n- Demographics\n- Psychographics\n\nSlide 2: Campaign Plan\n- Channels\n- Budget",
+            "category": "presentation"
+        },
+        {
+            "content": "Board Meeting Presentation\nSlide 1: Financial Overview\n- Revenue\n- Expenses\n- Profit\n\nSlide 2: Strategic Initiatives\n- M&A\n- New markets",
+            "category": "presentation"
+        },
+        {
+            "content": "Backup archive of production database with user data, transaction logs, and system configurations.",
+            "category": "archive"
+        },
+        {
+            "content": "Compressed folder containing marketing campaign assets: images, videos, and design files.",
+            "category": "archive"
+        },
+        {
+            "content": "Encrypted backup of sensitive customer information and financial records.",
+            "category": "archive"
+        },
+        {
+            "content": "ZIP archive of quarterly reports, board meeting minutes, and legal documents.",
+            "category": "archive"
+        },
+        {
+            "content": "TAR.GZ archive: Source code, build scripts, and deployment instructions for v2.1 release.",
+            "category": "archive"
+        },
+        {
+            "content": "7z archive: High-resolution product images, branding guidelines, and logo files.",
+            "category": "archive"
+        },
+        {
+            "content": "RAR archive: Historical sales data, customer lists, and pricing sheets.",
+            "category": "archive"
+        },
+        {
+            "content": "Encrypted ZIP: HR records, payroll data, and tax documents.",
+            "category": "archive"
+        },
+        {
+            "content": "Archive of email correspondence: 2019-2023, including attachments and calendar invites.",
+            "category": "archive"
+        },
+        {
+            "content": "Backup archive: Application logs, error reports, and crash dumps for diagnostics.",
+            "category": "archive"
+        },
+        {
+            "content": "Compressed backup: Website assets, HTML templates, CSS styles, and JavaScript files.",
+            "category": "archive"
+        },
+        {
+            "content": "Archive: Marketing videos, product demo recordings, and training webinars.",
+            "category": "archive"
+        },
+        {
+            "content": "Encrypted archive: System logs, error reports, and performance metrics.",
+            "category": "archive"
+        },
+        {
+            "content": "def process_data(data):\n    try:\n        result = transform_data(data)\n        return result\nexcept Exception as e:\n        logger.error(f'Error processing data: {e}')\n        raise",
+            "category": "code"
+        },
+        {
+            "content": "class DataProcessor:\n    def __init__(self, config):\n        self.config = config\n        self.initialize_connection()\n\n    def process_batch(self, items):\n        return [self.transform(item) for item in items]",
+            "category": "code"
+        },
+        {
+            "content": "async def fetch_data(url):\n    async with aiohttp.ClientSession() as session:\n        async with session.get(url) as response:\n            return await response.json()",
+            "category": "code"
+        },
+        {
+            "content": "CREATE TABLE analytics (\n    id SERIAL PRIMARY KEY,\n    event_type VARCHAR(50),\n    timestamp TIMESTAMP,\n    user_id UUID,\n    metadata JSONB\n);",
+            "category": "database"
+        },
+        {
+            "content": "ALTER TABLE users\nADD COLUMN last_login TIMESTAMP,\nADD COLUMN login_count INTEGER DEFAULT 0;",
+            "category": "database"
+        },
+        {
+            "content": "WITH monthly_stats AS (\n    SELECT\n        date_trunc('month', created_at) as month,\n        COUNT(*) as total_orders,\n        SUM(amount) as total_revenue\n    FROM orders\n    GROUP BY month\n)",
+            "category": "database"
+        },
+        {
+            "content": "E-commerce Order Summary\nOrders: 3,200\nReturned: 180\nCancelled: 75\nConversion Rate: 2.8%\nTop Product: Wireless Earbuds",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "Healthcare Clinic Report\nTotal Patients: 1,200\nAppointments Missed: 45\nAvg. Wait Time: 18 mins\nSatisfaction Score: 4.6/5",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "Quarterly Payroll Breakdown\nQ1: $350,000\nQ2: $375,000\nQ3: $390,000\nQ4: $410,000\nAnnual Growth: 17%",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "Project Resource Allocation\nDesign: 25%\nDevelopment: 45%\nTesting: 20%\nManagement: 10%",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "University Budget 2025\nResearch Grants: $2.5M\nSalaries: $5M\nInfrastructure: $1.2M\nTotal: $8.7M",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "Retail Stock Analysis\nCategory: Apparel\nTotal SKUs: 800\nLow Stock: 50\nOut of Stock: 12\nReorder Rate: 6.5%",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "Marketing Spend by Channel\nSocial Media: $15,000\nEmail: $10,000\nSEO: $5,000\nAffiliates: $4,000",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "Sales Comparison\nRegion A: $150K\nRegion B: $130K\nRegion C: $145K\nYoY Growth: 11%",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "IT Department Dashboard\nOpen Tickets: 78\nResolved: 120\nAvg Resolution Time: 2.5 days\nEscalations: 6",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "Customer Satisfaction Metrics\nSurveyed: 1,500\nNPS: 67\nDetractors: 120\nPromoters: 890",
+            "category": "spreadsheet"
+        },
+        {
+            "content": "def calculate_net_profit(revenue, expenses):\n    \"\"\"Return the net profit from revenue and expenses.\"\"\"\n    return revenue - expenses",
+            "category": "code"
+        },
+        {
+            "content": "async def fetch_patient_data(patient_id):\n    url = f\"/api/patients/{patient_id}\"\n    async with aiohttp.ClientSession() as session:\n        async with session.get(url) as response:\n            return await response.json()",
+            "category": "code"
+        },
+        {
+            "content": "class InventoryTracker:\n    def __init__(self):\n        self.stock = {}\n\n    def add_item(self, item, qty):\n        self.stock[item] = self.stock.get(item, 0) + qty",
+            "category": "code"
+        },
+        {
+            "content": "function calculateROI(gain, cost) {\n    return ((gain - cost) / cost) * 100;\n}",
+            "category": "code"
+        },
+        {
+            "content": "const dbConnect = async () => {\n    try {\n        await mongoose.connect(process.env.DB_URI);\n    } catch (err) {\n        console.error(\"DB Connection Error\", err);\n    }\n};",
+            "category": "code"
+        },
+        {
+            "content": "def generate_report(data):\n    \"\"\"Create a CSV report from analytics data.\"\"\"\n    with open('report.csv', 'w') as f:\n        writer = csv.writer(f)\n        writer.writerows(data)",
+            "category": "code"
+        },
+        {
+            "content": "class AuthService:\n    def login(self, username, password):\n        return username == \"admin\" and password == \"1234\"",
+            "category": "code"
+        },
+        {
+            "content": "from datetime import datetime\nprint(f\"Today's date is: {datetime.now().date()}\")",
+            "category": "code"
+        },
+        {
+            "content": "if __name__ == '__main__':\n    print(\"Starting the application...\")",
+            "category": "code"
+        },
+        {
+            "content": "const sum = (a, b) => a + b;\nconsole.log(sum(5, 3));",
+            "category": "code"
+        },
+        {
+            "content": "CREATE TABLE patients (\n    patient_id INT PRIMARY KEY,\n    name VARCHAR(100),\n    dob DATE,\n    blood_type CHAR(2)\n);",
+            "category": "database"
+        },
+        {
+            "content": "SELECT region, COUNT(*) AS total_sales\nFROM orders\nGROUP BY region\nORDER BY total_sales DESC;",
+            "category": "database"
+        },
+        {
+            "content": "ALTER TABLE employees ADD COLUMN position VARCHAR(50);",
+            "category": "database"
+        },
+        {
+            "content": "CREATE INDEX idx_product_name ON products(name);",
+            "category": "database"
+        },
+        {
+            "content": "DELETE FROM sessions WHERE created_at < NOW() - INTERVAL '30 days';",
+            "category": "database"
+        },
+        {
+            "content": "UPDATE inventory SET quantity = quantity - 1 WHERE product_id = 123;",
+            "category": "database"
+        },
+        {
+            "content": "CREATE TABLE appointments (\n    id SERIAL PRIMARY KEY,\n    patient_id INT,\n    time TIMESTAMP,\n    FOREIGN KEY (patient_id) REFERENCES patients(patient_id)\n);",
+            "category": "database"
+        },
+        {
+            "content": "INSERT INTO logs (event, created_at) VALUES ('login_attempt', CURRENT_TIMESTAMP);",
+            "category": "database"
+        },
+        {
+            "content": "SELECT department, AVG(salary) FROM employees GROUP BY department;",
+            "category": "database"
+        },
+        {
+            "content": "DROP TABLE temp_user_sessions;",
+            "category": "database"
+        },
+        {
+            "content": "Slide 1: Patient Safety Protocols\n- Hand hygiene\n- Medication checks\n- Emergency drills\n\nSlide 2: Outcome Metrics\n- Incident Rate: 0.4%\n- Compliance: 98%",
+            "category": "presentation"
+        },
+        {
+            "content": "Slide 1: Cybersecurity Overview\n- Threat Landscape\n- Risk Assessment\n\nSlide 2: Key Measures\n- MFA\n- SIEM Tools\n- Staff Training",
+            "category": "presentation"
+        },
+        {
+            "content": "Slide 1: Sales Performance by Region\n- North: +12%\n- South: +7%\n- West: -3%\n\nSlide 2: Next Steps\n- Focus on West\n- Launch Incentive Plan",
+            "category": "presentation"
+        },
+        {
+            "content": "Slide 1: E-commerce Trends 2025\n- Mobile-first shopping\n- AI-powered recommendations\n\nSlide 2: Predictions\n- 20% rise in cart size\n- Lower bounce rates",
+            "category": "presentation"
+        },
+        {
+            "content": "Slide 1: HR Onboarding Program\n- Company Culture\n- Code of Conduct\n\nSlide 2: Resources\n- Benefits Portal\n- Training Modules",
+            "category": "presentation"
+        },
+        {
+            "content": "Slide 1: Product Development Timeline\n- MVP: May 2024\n- Beta: Sep 2024\n- Launch: Jan 2025\n\nSlide 2: Risks & Mitigation\n- Staffing\n- Budget",
+            "category": "presentation"
+        },
+        {
+            "content": "Slide 1: Revenue Breakdown Q1\n- SaaS: $500K\n- Services: $300K\n- Training: $200K\n\nSlide 2: Forecast\n- Q2 Target: $1.2M",
+            "category": "presentation"
+        },
+        {
+            "content": "Slide 1: Healthcare IT Implementation\n- EMR Rollout\n- Staff Training\n\nSlide 2: KPIs\n- Adoption Rate: 85%\n- Downtime: <1%",
+            "category": "presentation"
+        },
+        {
+            "content": "Slide 1: Logistics Optimization Plan\n- Route Mapping\n- Warehouse Relocation\n\nSlide 2: Cost Savings\n- Fuel: -10%\n- Time: -15%",
+            "category": "presentation"
+        },
+        {
+            "content": "Slide 1: Client Case Study\n- Company: FinTechX\n- Challenge: Low Engagement\n\nSlide 2: Our Solution\n- Gamification\n- Email Retargeting\n- Result: +34% MAU",
+            "category": "presentation"
+        }
+    ]
+}
